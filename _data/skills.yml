@@ -20,18 +20,18 @@
       level: 3
     - name: "Robust Designing, Lean"
       level: 3
-    - name: "DFM / DFA / etc."
+    - name: "DFM / DFA / DFX"
       level: 4
 
 - domain: "Domain Knowledge"
   items:
-    - name: "HVAC & Home Appliances"
-      level: 3
-    - name: "EV & Ecosystem"
+    - name: "E-Mobility & Ecosystem"
       level: 4
-    - name: "Energy Generation"
+    - name: "Power Generation"
       level: 4
     - name: "Paper & Pulp Machinery"
+      level: 3
+    - name: "HVAC & Home Appliances"
       level: 3
 
 - domain: "Business & Operation"
@@ -58,11 +58,11 @@
 
 - domain: "Tools & Workflow"
   items:
-    - name: "Personal Knowledge Management (PKM)"
-      level: 5
     - name: "Additive Manufacturing (FDM, SLA)"
       level: 4
+    - name: "Knowledge Management (PKM)"
+      level: 5
     - name: "Data Analysis & BI (Excel, R, Power BI)"
       level: 4
-    - name: "Task & Workflow Management"
+    - name: "PDM, PLM"
       level: 4

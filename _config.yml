@@ -6,13 +6,13 @@ baseurl: ""
 
 author:
   name: "Siam Shakil"
-  role: "Mechanical Engineer"
+  role: "Mechanical Engineer · Key Account Manager"
   org: "BJIT Ltd · BanglaCAT"
   location: "Dhaka, Bangladesh"
   coords: "23.8103°N 90.4125°E"
   cert: "CSWP"
-  services: "Mechanical System Design · Business Operation"
-  domain_focus: "Energy · EV"
+  services: "Mechanical System Design · Technical Business Operation"
+  domain_focus: "E-Mobility · Energy · Industrial Equipment"
   # Split on purpose: the full address never appears in built HTML or feed.xml.
   # A script in index.html joins the parts in the browser.
   email_user: "siam.shakil3"
