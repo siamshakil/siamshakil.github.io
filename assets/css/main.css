@@ -152,6 +152,8 @@ nav.site-nav {
   display: flex;
   gap: 2rem;
   list-style: none;
+  min-width: 0;
+  white-space: nowrap;
 }
 .nav-links a {
   font-family: var(--font-mono);
@@ -662,6 +664,13 @@ footer {
   border: 1px solid var(--border);
   background: var(--bg-card);
   cursor: pointer;
+  /* reset <button> defaults */
+  display: block;
+  width: 100%;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  appearance: none;
 }
 .photo-item img {
   width: 100%;
@@ -699,13 +708,18 @@ footer {
   transition: opacity 180ms ease, transform 180ms ease;
   pointer-events: none;
 }
-.photo-item:hover {
+.photo-item:hover,
+.photo-item:focus-visible {
   border-color: var(--accent);
 }
-.photo-item:hover img { transform: scale(1.06); }
+.photo-item:hover img,
+.photo-item:focus-visible img { transform: scale(1.06); }
 .photo-item:hover::before,
-.photo-item:hover::after { opacity: 1; }
-.photo-item:hover::after { transform: translateY(0); }
+.photo-item:hover::after,
+.photo-item:focus-visible::before,
+.photo-item:focus-visible::after { opacity: 1; }
+.photo-item:hover::after,
+.photo-item:focus-visible::after { transform: translateY(0); }
 
 /* lightbox overlay */
 .lb-overlay {
@@ -734,6 +748,9 @@ footer {
   position: fixed;
   top: 1.25rem;
   right: 1.5rem;
+  background: none;
+  border: 0;
+  padding: 0.25rem;
   font-family: var(--font-mono);
   font-size: var(--sz-sm);
   color: var(--fg-muted);
@@ -788,8 +805,34 @@ footer {
 @media (max-width: 480px) {
   .skills-grid { grid-template-columns: 1fr; }
   .skill-domain { border-right: none !important; }
+  .nav-inner { padding: 0 1rem; }
   .nav-links { gap: 0.875rem; }
 }
+
+/* six links don't fit below ~560px: let the row scroll sideways instead of overflowing the page */
+@media (max-width: 600px) {
+  .nav-inner { gap: 1rem; }
+  .nav-logo { flex-shrink: 0; }
+  .nav-links {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-left: 4px;
+    scrollbar-width: none;
+    -webkit-mask-image: linear-gradient(to right, #000 85%, transparent);
+            mask-image: linear-gradient(to right, #000 85%, transparent);
+    padding-right: 1.5rem;
+  }
+  .nav-links::-webkit-scrollbar { display: none; }
+}
+
+/* ── KEYBOARD FOCUS ───────────────────────────────────────── */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+.nav-links a:focus-visible { outline-offset: 2px; }
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }

@@ -214,7 +214,7 @@ layout: default
           Open to roles in Design Engineering, R&amp;D, Business Development & Operations.
           Also happy to talk about art, literature, music, perfumes, and photography.
         </p>
-        <a href="mailto:{{ site.author.email }}" class="cta-btn">Email Me →</a>
+        <a href="#contact" class="cta-btn js-mail" data-u="{{ site.author.email_user }}" data-d="{{ site.author.email_domain }}">Email Me →</a>
       </div>
       <div class="contact-links">
         <a href="{{ site.author.linkedin }}" class="contact-link" target="_blank" rel="noopener">
@@ -239,6 +239,11 @@ layout: default
 </section>
 
 <script>
+  // Assemble the mailto link in the browser so scrapers don't see the address in the HTML
+  document.querySelectorAll('.js-mail').forEach(function (a) {
+    a.href = 'mailto:' + a.dataset.u + '@' + a.dataset.d;
+  });
+
   // Easter egg: click the hero name to cycle the colour scheme
   (function () {
     var themes = ['dark', 'oled-gold', 'light-neon', 'light-burgundy'];

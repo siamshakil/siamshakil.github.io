@@ -13,7 +13,10 @@ author:
   cert: "CSWP"
   services: "Mechanical System Design · Business Operation"
   domain_focus: "Energy · EV"
-  email: "siam.shakil3@gmail.com"
+  # Split on purpose: the full address never appears in built HTML or feed.xml.
+  # A script in index.html joins the parts in the browser.
+  email_user: "siam.shakil3"
+  email_domain: "gmail.com"
   linkedin: "https://www.linkedin.com/in/siam-shakil/"
   blog: "https://substack.com/@methodandfolly"
   cv_path: "/assets/cv-siamshakil.pdf"
@@ -46,10 +49,8 @@ defaults:
     values:
       layout: "project"
 
-include:
-  - assets/photos
-
 exclude:
+  - scripts/
   - README.md
   - Gemfile
   - Gemfile.lock

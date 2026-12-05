@@ -1,0 +1,4 @@
+# Optional alt text / descriptions for assets/photos/, keyed by exact filename.
+# Photos without an entry get "Photograph N of M by <name>".
+# Example:
+# "01.jpg": "What the photo shows, where it was taken"
