@@ -35,6 +35,20 @@ Then open **http://localhost:4000/**.
 Drop image files (`.jpg`, `.jpeg`, `.png`, `.webp`, `.gif`, `.avif`) into `assets/photos/`.
 They appear automatically on the [Photos](photos.html) page - no config or file list to maintain.
 
+- **Order** is by filename, as text. Zero-pad numbers (`01.jpg`, `02.jpg` … `10.jpg`) or `10` sorts before `2`.
+- **Alt text** (optional): add `"filename.jpg": "description"` to `_data/photos.yml`.
+- **Thumbnails** are generated in CI by `scripts/make_thumbs.py` (into the gitignored `assets/photos/thumbs/`).
+  Locally the gallery falls back to full-size images; to preview thumbnails, run `python scripts/make_thumbs.py` (needs `pip install pillow`).
+
+## Gems
+
+`Gemfile.lock` is committed so CI and local builds use the same gem versions. It lists both the
+Windows and Linux platforms. After `bundle update`, keep Linux in it:
+
+```powershell
+bundle lock --add-platform x86_64-linux
+```
+
 ## Project structure
 
 | Path | Purpose |
