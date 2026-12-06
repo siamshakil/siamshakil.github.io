@@ -34,7 +34,7 @@ is an estimate or the sources disagree, it says so. Use the tabs to move between
 
 <!-- CHARGING -->
 <section class="evk-panel active" id="evk-charging" role="tabpanel" aria-labelledby="evk-tab-charging">
-  <h3 class="evk-h3">Charging modes at a glance (IEC terms, 230/400 V grids like Bangladesh)</h3>
+  <h3 class="evk-h3">Charging modes (IEC, 230/400 V)</h3>
   <div class="evk-cards">
     <div class="evk-card a"><span class="evk-lbl">Mode 2 · AC socket</span><span class="evk-val">2.3-3.7 kW</span><span class="evk-cs">230 V household socket, in-cable protection · 10-20 hr · US "Level 1"</span></div>
     <div class="evk-card b"><span class="evk-lbl">Mode 3 · AC wallbox</span><span class="evk-val">7.4-22 kW</span><span class="evk-cs">7.4 kW single-phase, 11-22 kW three-phase 400 V · 3-8 hr · US "Level 2"</span></div>
@@ -254,6 +254,9 @@ is an estimate or the sources disagree, it says so. Use the tabs to move between
 
 Figures as of December 2026. Bangladesh budget figures are the proposals presented in June 2026; check enacted rates with NBR.
 
+<details class="sources" markdown="1">
+<summary>Show all sources</summary>
+
 - Battery prices: [BloombergNEF - pack prices fall to $108/kWh (Dec 2025)](https://about.bnef.com/insights/clean-transport/lithium-ion-battery-pack-prices-fall-to-108-per-kilowatt-hour) · [Energy-Storage.news summary](https://www.energy-storage.news/li-ion-battery-pack-prices-fell-8-since-last-year-despite-metals-prices-rising-bloombergnef-says/)
 - Lithium: [Mysteel - lithium carbonate outlook (Nov 2026)](https://www.mysteel.net/analysis/5150281-lithium-carbonate-in-2027-narrowing-deficit-meets-slowing-demand-growth) · [SMM - H1 2026 review](https://news.metal.com/newscontent/103999641-smm-analysis2026-h1-lithium-carbonate-market-review-and-h2-outlook)
 - Sodium-ion: [CnEVPost - CATL sodium-ion in production cars](https://cnevpost.com/2026/02/05/catl-sodium-batteries-begin-deployment-in-production-passenger-vehicles/) · [Electrek - CATL sodium-ion rollout](https://electrek.co/2026/04/22/catl-launching-sodium-ion-batteries-evs-2026/)
@@ -265,11 +268,23 @@ Figures as of December 2026. Bangladesh budget figures are the proposals present
 - Rare earths: [S&P Global - supply bottlenecks in 2026](https://www.spglobal.com/energy/en/news-research/latest-news/metals/012726-rare-earth-supply-bottlenecks-set-to-persist-in-2026) · [Yahoo Finance - export pause nears expiry](https://finance.yahoo.com/markets/commodities/articles/china-rare-earth-export-pause-123614106.html)
 - Comparable markets: [e-Mobility+ - India charging stations](https://emobilityplus.com/2025/12/06/india-expands-ev-ecosystem-with-39485-charging-stations-new-policy-push-under-pm-e-drive-scheme) · [electrive - India approves chargers, awaits deployment](https://www.electrive.com/2026/08/05/india-approves-chargers-awaits-deployment/) · [The Star - Hanoi ban moved to 2028](https://www.thestar.com.my/aseanplus/aseanplus-news/2026/06/16/hanoi-to-ban-substandard-petrol-powered-motorcycles-in-inner-city-from-2028) · [Business Recorder - Pakistan EV Policy 2025-30](https://www.brecorder.com/news/40368626/pakistan-launches-national-electric-vehicle-policy-2025-30)
 
+</details>
+
 <script>
 (function () {
   var root = document.querySelector('.evk');
   if (!root) return;
   root.classList.add('evk-js'); // without JS, all panels stay visible and the tab bar is hidden
+
+  // Fade the right edge of tables that can scroll sideways, until scrolled to the end
+  function markScroll(box) {
+    var more = box.scrollWidth - box.clientWidth - box.scrollLeft > 4;
+    box.classList.toggle('has-more', more);
+  }
+  var boxes = Array.prototype.slice.call(root.querySelectorAll('.evk-scroll'));
+  function markAll() { boxes.forEach(markScroll); }
+  boxes.forEach(function (b) { b.addEventListener('scroll', function () { markScroll(b); }, { passive: true }); });
+  window.addEventListener('resize', markAll);
   var tabs = Array.prototype.slice.call(root.querySelectorAll('.evk-tab'));
 
   function select(tab, focus) {
@@ -282,6 +297,7 @@ Figures as of December 2026. Bangladesh budget figures are the proposals present
       if (panel) panel.classList.toggle('active', on);
     });
     if (focus) tab.focus();
+    markAll(); // hidden panels measure 0 wide, so re-check on every switch
   }
 
   tabs.forEach(function (tab, i) {
@@ -295,5 +311,6 @@ Figures as of December 2026. Bangladesh budget figures are the proposals present
       if (next) { e.preventDefault(); select(next, true); }
     });
   });
+  markAll();
 })();
 </script>

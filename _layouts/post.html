@@ -6,8 +6,8 @@ layout: default
     <span class="breadcrumb"><a href="{{ '/writing/' | relative_url }}">← All Writing</a></span>
     <h1 class="single-title">{{ page.title }}</h1>
     <div class="single-subline">
-      <span class="mono muted" style="font-size:var(--sz-xs);">{{ page.date | date: "%Y · %b %-d" }}</span>
-      {% if page.updated %}<span class="mono muted" style="font-size:var(--sz-xs);">· Updated {{ page.updated | date: "%Y · %b %-d" }}</span>{% endif %}
+      {% assign shown_date = page.updated | default: page.date %}
+      <span class="mono muted" style="font-size:var(--sz-xs);">{{ shown_date | date: "%Y · %b %-d" }}</span>
       {% if page.tags %}
         <span class="post-tag">{{ page.tags | join: " · " }}</span>
       {% endif %}
