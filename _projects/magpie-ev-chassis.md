@@ -111,6 +111,8 @@ The model is written as text, so each revision can be read and compared like an 
 
 ## What comes next
 
-Nothing has been built or physically tested, crash has only hand estimates, and the car is not road-legal. Next is my own
-strength, twist, fatigue and crash analysis, and taking mass out. No metal gets cut until the joints meet
-the target, the donor points are confirmed and someone qualified has checked the design.
+The project is still at the exploration stage. The commercial parts list, the bill of materials (BOM) and
+the manufacturing bill of materials (MBOM) are all under review. The next step is to analyze and optimize
+the chassis and mounting frames in depth.
+
+Nothing has been built or physically tested, crash has only hand estimates, and the car is not road-legal.
