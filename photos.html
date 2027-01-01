@@ -1,16 +1,12 @@
 ---
 layout: default
 title: Photos
+description: "Photographs by Siam Shakil."
 ---
 
-<div class="list-page-header">
-  <div class="list-page-inner">
-    <p class="label" style="margin-bottom:0.75rem;">§ - Visual Log</p>
-    <h1 class="list-page-title">Photos</h1>
-  </div>
-</div>
+<div class="page-head container"><h1>Photos</h1></div>
 
-<section class="section">
+<section class="page-body">
   <div class="container">
 
     {% comment %}
@@ -39,16 +35,16 @@ title: Photos
       {% assign thumb_key = thumb | append: "|" %}
       {% if thumb_paths contains thumb_key %}{% assign grid_src = thumb %}{% else %}{% assign grid_src = photo.path %}{% endif %}
       {% if site.data.photos[photo.name] %}{% assign alt = site.data.photos[photo.name] %}{% else %}{% capture alt %}Photograph {{ forloop.index }} of {{ photos.size }} by {{ site.author.name }}{% endcapture %}{% endif %}
-      <button type="button" class="photo-item" data-full="{{ photo.path | relative_url }}" aria-label="Open larger: {{ alt | escape }}">
+      <a class="photo-item" href="{{ photo.path | relative_url }}" aria-label="Open larger: {{ alt | escape }}">
         <img src="{{ grid_src | relative_url }}" alt="{{ alt | escape }}" loading="lazy" decoding="async">
-      </button>
+      </a>
       {% endfor %}
     </div>
 
     <!-- Lightbox -->
     <div class="lb-overlay" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
-      <button type="button" class="lb-close" id="lb-close">[ ESC / CLOSE ]</button>
-      <img id="lb-img" src="" alt="">
+      <button type="button" class="lb-close" id="lb-close">Close</button>
+      <img id="lb-img" alt="">
     </div>
 
     <script>
@@ -61,22 +57,28 @@ title: Photos
         function open(btn) {
           opener = btn;
           var thumb = btn.querySelector('img');
-          img.src = btn.dataset.full;
+          img.src = btn.href;
           img.alt = thumb ? thumb.alt : '';
           lb.hidden = false;
           lb.classList.add('open');
+          document.documentElement.style.overflow = 'hidden';
           closeBtn.focus();
         }
         function close() {
           if (lb.hidden) return;
           lb.classList.remove('open');
           lb.hidden = true;
-          img.src = '';
+          document.documentElement.style.overflow = '';
+          img.removeAttribute('src');
           if (opener) opener.focus();
         }
 
         document.querySelectorAll('.photo-item').forEach(function (btn) {
-          btn.addEventListener('click', function () { open(btn); });
+          btn.addEventListener('click', function (e) {
+            if (e.ctrlKey || e.metaKey || e.shiftKey) return; // let the browser open a new tab
+            e.preventDefault();
+            open(btn);
+          });
         });
         lb.addEventListener('click', close);
         document.addEventListener('keydown', function (e) {
@@ -86,7 +88,7 @@ title: Photos
       })();
     </script>
     {% else %}
-    <p class="muted mono" style="font-size:var(--sz-sm);">// No photos yet - drop images into <code>assets/photos/</code></p>
+    <p>No photos yet. Add images to <code>assets/photos/</code>.</p>
     {% endif %}
 
   </div>

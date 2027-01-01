@@ -1,13 +1,20 @@
-<nav class="site-nav">
+<header class="site-nav">
   <div class="nav-inner">
-    <a href="{{ '/' | relative_url }}" class="nav-logo">SSH://</a>
-    <ul class="nav-links">
-      <li><a href="{{ '/#about' | relative_url }}">About</a></li>
-      <li><a href="{{ '/#skills' | relative_url }}">Skills</a></li>
-      <li><a href="{{ '/projects/' | relative_url }}">Projects</a></li>
-      <li><a href="{{ '/writing/' | relative_url }}">Writing</a></li>
-      <li><a href="{{ '/photos/' | relative_url }}">Photos</a></li>
-      <li><a href="{{ '/#contact' | relative_url }}">Contact</a></li>
-    </ul>
+    <a href="{{ '/' | relative_url }}" class="nav-logo">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 8.5 16 7l14 1.5" /><path d="M16 4v6" /><path class="fill" d="M10.5 11h11v11a5.5 5.5 0 0 1-11 0z" /><path d="m11 21 10-9M11 12l10 9" /></svg>
+      Siam Shakil
+    </a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <nav id="nav-links" class="nav-links" aria-label="Main">
+      <a href="{{ '/#about' | relative_url }}">About</a>
+      <a href="{{ '/#skills' | relative_url }}">Skills</a>
+      <a href="{{ '/projects/' | relative_url }}"{% if page.url == '/projects/' %} aria-current="page"{% elsif page.url contains '/projects/' %} aria-current="location"{% endif %}>Projects</a>
+      <a href="{{ '/writing/' | relative_url }}"{% if page.url == '/writing/' %} aria-current="page"{% elsif page.url contains '/writing/' %} aria-current="location"{% endif %}>Writing</a>
+      <a href="{{ '/photos/' | relative_url }}"{% if page.url == '/photos/' %} aria-current="page"{% elsif page.url contains '/photos/' %} aria-current="location"{% endif %}>Photos</a>
+      <a href="{{ '/#contact' | relative_url }}">Contact</a>
+    </nav>
+    <button type="button" class="theme-toggle" aria-label="Dark mode" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><path class="fill" d="M12 3.5a8.5 8.5 0 0 1 0 17z" /></svg>
+    </button>
   </div>
-</nav>
+</header>

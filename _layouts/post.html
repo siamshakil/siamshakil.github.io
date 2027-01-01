@@ -2,18 +2,15 @@
 layout: default
 ---
 <div class="single-header">
-  <div class="single-meta">
-    <span class="breadcrumb"><a href="{{ '/writing/' | relative_url }}">← All Writing</a></span>
-    <h1 class="single-title">{{ page.title }}</h1>
-    <div class="single-subline">
-      {% assign shown_date = page.updated | default: page.date %}
-      <span class="mono muted" style="font-size:var(--sz-xs);">{{ shown_date | date: "%Y · %b %-d" }}</span>
-      {% if page.tags %}
-        <span class="post-tag">{{ page.tags | join: " · " }}</span>
-      {% endif %}
-    </div>
-  </div>
+  <a class="back" href="{{ '/writing/' | relative_url }}">All writing</a>
+  <h1>{{ page.title }}</h1>
+  <p class="single-meta">
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%-d %B %Y" }}</time>
+    {% if page.updated %}<span>Updated <time datetime="{{ page.updated | date_to_xmlschema }}">{{ page.updated | date: "%-d %B %Y" }}</time></span>{% endif %}
+    {% if page.tags.size > 0 %}<span>{{ page.tags | join: ", " }}</span>{% endif %}
+  </p>
 </div>
 <article class="single-content">
+  {% if page.note %}<p class="dated-note">{{ page.note }}</p>{% endif %}
   {{ content }}
 </article>

@@ -1,13 +1,19 @@
 ---
-title: "Samaras Suppliers - Optimized Drop Box for Emergency Medical Supplies"
-order: 1
+title: "Samaras Suppliers, a drop box for medical supplies"
+order: 2
 year: 2019
-status: "Generative Design"
+status: "Generative design"
 tags: ["Generative Design", "Solid Edge", "Topology Optimization", "Biomimicry"]
-excerpt: "A biomimetic air-drop container inspired by the samara (maple) seed - it autorotates while free-falling to cut impact velocity and land delicate medical payloads safely. One part was optimised with generative design in Solid Edge for ~50% mass reduction."
+excerpt: "A biomimetic air-drop container inspired by the samara (maple) seed - it autorotates while free-falling to cut impact velocity and protect delicate medical payloads. One part was optimised with generative design in Solid Edge for about 50% less mass."
+evidence: "Simulation, one part at a 48 lb load"
+summary: "An air-drop container for medical supplies, inspired by the maple seed. It spins as it falls, which slows the descent."
+image: /assets/images/projects/samaras-suppliers.webp
+image_alt: "Render of a drop box with two rotor blades, a red mesh shell and a black round nose"
+image_w: 640
+image_h: 480
 ---
 
-![Samaras Suppliers drop box](/assets/images/projects/samaras-suppliers.png)
+![Samaras Suppliers drop box](/assets/images/projects/samaras-suppliers.webp){: width="640" height="480"}
 
 The model is named **Samaras Suppliers** after the samara seed: like a maple seed, it has wings, and
 while free-falling it rotates - which slows the descent and helps it land safely, decreasing the impact

@@ -1,264 +1,89 @@
 ---
 layout: default
 ---
-
-<!-- HERO -->
-<section id="hero">
-  <div class="hero-inner">
-    <p class="hero-eyebrow">// Engineer · Technology Business Developer · {{ site.author.location }}</p>
+<section class="hero container">
+  <div class="hero-copy">
     <h1 class="hero-name">Siam Shakil</h1>
-    <p class="hero-descriptor">
-      I design mechanical systems and build the business case for them.
-      <em>Engineering meets revenue</em> - from ideation to market.
-    </p>
-    <a href="#contact" class="cta-btn">Open to opportunities →</a>
-
-    <!-- TITLE BLOCK - engineering drawing identity card -->
-    <div class="title-block">
-      <div class="tb-col">
-        <div class="tb-cell">
-          <span class="tb-label">Full Name</span>
-          <span class="tb-value hi">{{ site.author.name }}</span>
-        </div>
-        <div class="tb-cell">
-          <span class="tb-label">Role</span>
-          <span class="tb-value">{{ site.author.role }}</span>
-        </div>
-      </div>
-      <div class="tb-col">
-        <div class="tb-cell">
-          <span class="tb-label">Organisations</span>
-          <span class="tb-value">{{ site.author.org }}</span>
-        </div>
-        <div class="tb-cell">
-          <span class="tb-label">Location</span>
-          <span class="tb-value">{{ site.author.location }}</span>
-        </div>
-      </div>
-      <div class="tb-col">
-        <div class="tb-cell">
-          <span class="tb-label">Focus</span>
-          <span class="tb-value">{{ site.author.domain_focus }}</span>
-        </div>
-        <div class="tb-cell">
-          <span class="tb-label">Services</span>
-          <span class="tb-value hi">{{ site.author.services }}</span>
-        </div>
-      </div>
-    </div>
-  </div>
-  <div style="height:3rem;"></div>
-</section>
-
-<!-- ABOUT -->
-<section id="about" class="section">
-  <div class="container">
-    <div class="section-header">
-      <span class="label">§ 01 - About</span>
-      <hr class="rule-h" style="flex:1;">
-    </div>
-    <div class="about-grid">
-      <div class="about-body">
-        <p>
-          A mechanical engineer working across commercial territory - not by drift, but because
-          <strong>the most interesting problems sit at the boundary</strong> between how something
-          works and whether it should exist at all.
-        </p>
-        <p>
-          I started my career at <strong>BanglaCAT</strong> as a Management Trainee Officer, managing
-          business accounts for some of Bangladesh's most prominent organizations and supporting their
-          energy-generation operations.
-        </p>
-        <p>
-          I later moved to <strong>BJIT's Mechanical Department</strong> as an external R&amp;D engineer,
-          working with clients across Northern Europe, the USA, and Japan - gaining direct exposure to
-          global R&amp;D operations and <strong>cross-border stakeholder management</strong>.
-        </p>
-        <p>
-          Alongside this, I've maintained professional connections across the automobile, HVAC, and
-          manufacturing industries, and taken on independent technology and business consulting work.
-        </p>
-        <p>
-          My objective now is to bring these threads together - technical depth and business judgment -
-          to work at the <strong>interface of business and technology</strong>, with particular focus on
-          emerging fields: EV, clean energy, and additive manufacturing.
-        </p>
-        <p style="margin-top:1.5rem;">
-          <a href="{{ site.author.cv_path | relative_url }}" class="mono accent" style="font-size:0.8rem;letter-spacing:0.08em;border-bottom:1px solid var(--accent-dim);padding-bottom:1px;">
-            Download CV (PDF) →
-          </a>
-        </p>
-      </div>
-      <div>
-        <p class="label" style="margin-bottom:1rem;">Credentials, Certifications, &amp; Achievements</p>
-        <ul class="credentials-list">
-          {% for c in site.data.credentials %}
-          <li class="credential-item">
-            <span class="cred-tag">{{ c.tag }}</span>
-            <span class="cred-name">{{ c.name }}</span>
-            <span class="cred-issuer">{{ c.issuer }}</span>
-          </li>
-          {% endfor %}
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills" class="section">
-  <div class="container">
-    <div class="section-header">
-      <span class="label">§ 02 - Capability Matrix</span>
-      <hr class="rule-h" style="flex:1;">
-    </div>
-    <div class="skills-grid">
-      {% for domain in site.data.skills %}
-      <div class="skill-domain">
-        <span class="skill-domain-label">{{ domain.domain }}</span>
-        <ul class="skill-items">
-          {% for skill in domain.items %}
-          <li class="skill-item">
-            <span class="skill-name">{{ skill.name }}</span>
-            <span class="skill-dots">
-              {% for i in (1..5) %}
-                {% if i <= skill.level %}
-                  <span class="dot filled"></span>
-                {% else %}
-                  <span class="dot"></span>
-                {% endif %}
-              {% endfor %}
-            </span>
-          </li>
-          {% endfor %}
-        </ul>
-      </div>
-      {% endfor %}
-    </div>
-    <p class="label" style="margin-top:1rem;text-align:right;">
-      ◼ filled = proficient &nbsp;·&nbsp; ◻ open = familiar
+    <p class="hero-lead">I design mechanical systems and <mark>build the business case</mark> for them.</p>
+    <p class="actions">
+      <a href="#contact" class="btn btn--primary js-mail" data-u="{{ site.author.email_user }}" data-d="{{ site.author.email_domain }}">Email me</a>
+      <a href="{{ site.author.cv_path | relative_url }}" class="btn">Download CV (PDF)</a>
     </p>
   </div>
+  <a class="hero-figure" href="{{ '/projects/samaras-suppliers/' | relative_url }}" aria-label="See the Samaras drop box project">{% include hero-art.html %}</a>
+  <dl class="title-block">
+    <div><dt>Now</dt><dd>{{ site.author.role }}, {{ site.author.org }}</dd></div>
+    <div><dt>Before</dt><dd>{{ site.author.before }}</dd></div>
+    <div><dt>Focus</dt><dd>{{ site.author.domain_focus }}</dd></div>
+    <div><dt>Based in</dt><dd>{{ site.author.location }}</dd></div>
+  </dl>
 </section>
 
-<!-- PROJECTS (latest 4 on homepage) -->
-<section id="projects" class="section">
-  <div class="container">
-    <div class="section-header">
-      <span class="label">§ 03 - Selected Work</span>
-      <hr class="rule-h" style="flex:1;">
+<section id="about" class="section container">
+  <div class="section-head"><span class="balloon" aria-hidden="true">1</span><h2>About</h2></div>
+  <div class="about-grid">
+    <div class="about-body">
+      <p class="about-lead">The most interesting problems sit at the boundary between how something works and whether it should exist at all.</p>
+      <p>I'm a mechanical engineer who also works in commercial territory. I started at <strong>BanglaCAT</strong> as a Management Trainee Officer, managing business accounts for some of Bangladesh's most prominent organizations and supporting their energy-generation operations.</p>
+      <p>I then moved to <strong>BJIT's mechanical department</strong> as an external R&amp;D engineer. I work with clients across Northern Europe, the USA and Japan, with direct exposure to global R&amp;D operations and cross-border stakeholder management.</p>
+      <p>Alongside this I've kept professional connections across the automobile, HVAC and manufacturing industries, and taken on independent technology and business consulting.</p>
+      <p>I want to work where business and technology meet, especially in EVs, clean energy and additive manufacturing. I'm also building AI-assisted workflows into how I design, and <a href="{{ '/writing/' | relative_url }}">writing about it</a>.</p>
     </div>
-    <div class="projects-list">
-      {% assign sorted_projects = site.projects | sort: 'order' %}
-      {% for project in sorted_projects limit: 4 %}
-      <div class="project-item">
-        <span class="project-index">P.{{ forloop.index }}</span>
-        <div class="project-content">
-          <h3 class="project-title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
-          <p class="project-desc">{{ project.excerpt | strip_html | truncate: 220 }}</p>
-          <div class="project-tags">
-            {% for tag in project.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
-          </div>
-        </div>
-        <div class="project-meta">
-          <p class="project-year">{{ project.year }}</p>
-          <p class="project-status">{{ project.status }}</p>
-        </div>
-      </div>
-      {% endfor %}
-    </div>
-    {% if site.projects.size > 4 %}
-    <p style="margin-top:2rem;text-align:right;">
-      <a href="{{ '/projects/' | relative_url }}" class="mono accent" style="font-size:0.8rem;letter-spacing:0.08em;">All projects →</a>
-    </p>
-    {% endif %}
-  </div>
-</section>
-
-<!-- BLOG (latest 4 on homepage) -->
-<section id="blog" class="section">
-  <div class="container">
-    <div class="section-header">
-      <span class="label">§ 04 - Writing</span>
-      <hr class="rule-h" style="flex:1;">
-    </div>
-    <div class="blog-grid">
-      {% for post in site.posts limit: 4 %}
-      <article class="post-card">
-        <p class="post-date">{{ post.date | date: "%Y · %b" }}</p>
-        <h3 class="post-title"><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
-        <p class="post-excerpt">{{ post.excerpt | strip_html | truncate: 180 }}</p>
-        {% if post.tags %}<span class="post-tag">{{ post.tags | join: " · " }}</span>{% endif %}
-      </article>
-      {% endfor %}
-    </div>
-    {% if site.posts.size > 4 %}
-    <p style="margin-top:2rem;text-align:right;">
-      <a href="{{ '/writing/' | relative_url }}" class="mono accent" style="font-size:0.8rem;letter-spacing:0.08em;">All posts →</a>
-    </p>
-    {% endif %}
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" class="section">
-  <div class="container">
-    <div class="section-header">
-      <span class="label">§ 05 - Contact</span>
-      <hr class="rule-h" style="flex:1;">
-    </div>
-    <div class="contact-inner">
-      <div>
-        <h2 class="contact-heading">Let's work<br>on something<br>real.</h2>
-        <p class="contact-sub">
-          Open to roles in Design Engineering, R&amp;D, Business Development & Operations.
-          Also happy to talk about art, literature, music, perfumes, and photography.
-        </p>
-        <a href="#contact" class="cta-btn js-mail" data-u="{{ site.author.email_user }}" data-d="{{ site.author.email_domain }}">Email Me →</a>
-      </div>
-      <div class="contact-links">
-        <a href="{{ site.author.linkedin }}" class="contact-link" target="_blank" rel="noopener">
-          <span class="contact-link-label">LinkedIn</span>
-          <span>{{ site.author.linkedin | remove: "https://" }}</span>
-        </a>
-        <a href="{{ site.author.blog }}" class="contact-link" target="_blank" rel="noopener">
-          <span class="contact-link-label">Blogsite</span>
-          <span>{{ site.author.blog | remove: "https://" }}</span>
-        </a>
-        <a href="#" class="contact-link">
-          <span class="contact-link-label">Location</span>
-          <span>{{ site.author.location }}</span>
-        </a>
-        <a href="{{ site.author.cv_path | relative_url }}" class="contact-link" style="margin-top:auto;margin-bottom:0.9rem;">
-          <span class="contact-link-label">CV</span>
-          <span>Download PDF →</span>
-        </a>
-      </div>
+    <div>
+      <h3 class="table-title">Credentials and awards</h3>
+      <ul class="credentials">
+        {% for c in site.data.credentials %}
+        <li><span class="cred-name">{{ c.name }}</span><span class="cred-issuer">{{ c.issuer }}</span>{% if c.result %}<strong class="cred-result">{{ c.result }}</strong>{% endif %}</li>
+        {% endfor %}
+      </ul>
     </div>
   </div>
 </section>
 
-<script>
-  // Assemble the mailto link in the browser so scrapers don't see the address in the HTML
-  document.querySelectorAll('.js-mail').forEach(function (a) {
-    a.href = 'mailto:' + a.dataset.u + '@' + a.dataset.d;
-  });
+<section id="skills" class="section container">
+  <div class="section-head"><span class="balloon" aria-hidden="true">2</span><h2>Skills</h2><p>Underlined skills link to work that uses them.</p></div>
+  <div class="skills-grid">
+    {% for domain in site.data.skills %}
+    <div class="skill-group">
+      <h3>{{ domain.domain }}</h3>
+      <ul>
+        {% for skill in domain.items %}
+        <li>{% if skill.link %}<a href="{{ skill.link | relative_url }}">{{ skill.name }}</a>{% else %}{{ skill.name }}{% endif %}</li>
+        {% endfor %}
+      </ul>
+    </div>
+    {% endfor %}
+  </div>
+</section>
 
-  // Easter egg: click the hero name to cycle the colour scheme
-  (function () {
-    var themes = ['dark', 'oled-gold', 'light-neon', 'light-burgundy'];
-    var name = document.querySelector('.hero-name');
-    if (!name) return;
-    name.style.cursor = 'pointer';
-    name.title = '✦';
-    function current() {
-      try { return localStorage.getItem('sklTheme') || 'dark'; } catch (e) { return 'dark'; }
-    }
-    name.addEventListener('click', function () {
-      var next = themes[(themes.indexOf(current()) + 1) % themes.length];
-      if (next === 'dark') document.documentElement.removeAttribute('data-theme');
-      else document.documentElement.setAttribute('data-theme', next);
-      try { localStorage.setItem('sklTheme', next); } catch (e) {}
-    });
-  })();
-</script>
+<section id="projects" class="section container">
+  <div class="section-head"><span class="balloon" aria-hidden="true">3</span><h2>Projects</h2></div>
+  <div class="cards">
+    {% assign sorted_projects = site.projects | sort: 'order' %}
+    {% for project in sorted_projects limit: 4 %}{% if forloop.first %}{% include project-card.html project=project featured=true %}{% else %}{% include project-card.html project=project featured=false %}{% endif %}{% endfor %}
+  </div>
+  {% if site.projects.size > 4 %}<p class="more"><a href="{{ '/projects/' | relative_url }}">All projects</a></p>{% endif %}
+</section>
+
+<section id="blog" class="section container">
+  <div class="section-head"><span class="balloon" aria-hidden="true">4</span><h2>Writing</h2></div>
+  {% include writing-list.html limit=4 %}
+  <p class="more"><a href="{{ '/writing/' | relative_url }}">All writing</a></p>
+</section>
+
+<section id="contact" class="section container">
+  <div class="contact">
+    <div>
+      <h2>Let's work on something <span class="pen-under">real.</span></h2>
+      <p>Open to roles in design engineering, R&amp;D, business development and operations. Also happy to talk about art, literature, music, perfumes and photography.</p>
+      <p class="actions"><a href="#contact" class="btn btn--primary js-mail" data-u="{{ site.author.email_user }}" data-d="{{ site.author.email_domain }}">Email me</a></p>
+      <noscript><p class="no-js-mail">Email: {{ site.author.email_user }} at {{ site.author.email_domain }}</p></noscript>
+    </div>
+    <ul class="contact-links">
+      <li><a href="{{ site.author.linkedin }}" rel="noopener">LinkedIn</a></li>
+      <li><a href="{{ site.author.blog }}" rel="noopener">Substack</a></li>
+      <li><a href="{{ site.author.github }}" rel="noopener">GitHub</a></li>
+      <li><a href="{{ site.author.cv_path | relative_url }}">CV (PDF)</a></li>
+    </ul>
+  </div>
+</section>

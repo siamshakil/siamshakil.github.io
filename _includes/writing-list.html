@@ -1,0 +1,19 @@
+{% comment %} Merges local posts with _data/elsewhere.yml, newest first. Params: limit, level {% endcomment %}
+{% assign rows = "" | split: "" %}
+{% for post in site.posts %}{% assign d = post.updated | default: post.date | date: "%Y-%m-%d" %}{% assign key = d | append: "|p|" | append: post.url %}{% assign rows = rows | push: key %}{% endfor %}
+{% for e in site.data.elsewhere %}{% assign d = e.date | date: "%Y-%m-%d" %}{% assign key = d | append: "|e|" | append: e.url %}{% assign rows = rows | push: key %}{% endfor %}
+{% assign rows = rows | sort | reverse %}
+{% assign max = include.limit | default: 100 %}
+<ul class="writing-list">
+{% for row in rows limit: max %}{% assign bits = row | split: "|" %}
+  {% if bits[1] == "p" %}{% assign item = site.posts | where: "url", bits[2] | first %}{% assign place = nil %}{% else %}{% assign item = site.data.elsewhere | where: "url", bits[2] | first %}{% assign place = item.place %}{% endif %}
+  <li class="writing-row">
+    <p class="writing-date">{% if item.updated %}Updated {% endif %}<time datetime="{{ bits[0] }}">{{ bits[0] | date: "%b %Y" }}</time></p>
+    <div>
+      <h{{ include.level | default: 3 }}><a href="{% if place %}{{ item.url }}{% else %}{{ item.url | relative_url }}{% endif %}"{% if place %} rel="noopener"{% endif %}>{{ item.title }}</a></h{{ include.level | default: 3 }}>
+      <p>{{ item.summary | default: item.excerpt | strip_html }}</p>
+      {% if place %}<p class="writing-place">Read on {{ place }}</p>{% endif %}
+    </div>
+  </li>
+{% endfor %}
+</ul>

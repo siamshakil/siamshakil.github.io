@@ -30,6 +30,11 @@ Then open **http://localhost:4000/**.
 - Changes to `_config.yml` require a **server restart** (`Ctrl+C`, then rerun).
 - Stop the server with `Ctrl+C`.
 
+## Adding projects and articles
+
+- **Articles on other sites**: add them to `_data/elsewhere.yml`; they are merged into Writing by date.
+- **New project**: besides the text, set `summary`, `evidence`, `image`, `image_alt`, `image_w`, `image_h` in the front matter (used by the cards).
+
 ## Adding photos
 
 Drop image files (`.jpg`, `.jpeg`, `.png`, `.webp`, `.gif`, `.avif`) into `assets/photos/`.
@@ -59,7 +64,7 @@ bundle lock --add-platform x86_64-linux
 | `_includes/` | Reusable fragments (head, nav, footer) |
 | `_posts/` | Blog articles (`YYYY-MM-DD-title.md`) |
 | `_projects/` | Project case studies |
-| `_data/` | Structured data (skills, credentials) |
+| `_data/` | Structured data (skills, credentials, photo descriptions, outside articles) |
 | `assets/` | CSS, photos, CV, images |
 
 ## Deployment

@@ -1,23 +1,23 @@
 title: "Siam Shakil"
-tagline: "Mechanical Engineer & Technology Business Developer"
-description: "Mechanical engineer and technology business developer, bridging design R&D and commercial strategy. Based in Dhaka, Bangladesh."
+tagline: "Mechanical Design Engineer"
+description: "Mechanical design engineer in Dhaka with a background in technical sales. Projects and writing on e-mobility, energy and industrial equipment."
 url: "https://siamshakil.github.io"  
 baseurl: ""
 
 author:
   name: "Siam Shakil"
-  role: "Mechanical Engineer · Key Account Manager"
-  org: "BJIT Ltd · BanglaCAT"
+  role: "Senior Mechanical Design Engineer"
+  org: "BJIT"
+  before: "Sales and product support engineer, BanglaCAT"
   location: "Dhaka, Bangladesh"
   coords: "23.8103°N 90.4125°E"
-  cert: "CSWP"
-  services: "Mechanical System Design · Technical Business Operation"
-  domain_focus: "E-Mobility · Energy · Industrial Equipment"
+  domain_focus: "E-mobility, energy, industrial equipment"
   # Split on purpose: the full address never appears in built HTML or feed.xml.
-  # A script in index.html joins the parts in the browser.
+  # assets/js/site.js joins the parts in the browser.
   email_user: "siam.shakil3"
   email_domain: "gmail.com"
   linkedin: "https://www.linkedin.com/in/siam-shakil/"
+  github: "https://github.com/siamshakil"
   blog: "https://substack.com/@methodandfolly"
   cv_path: "/assets/cv-siamshakil.pdf"
 

@@ -1,32 +1,13 @@
 ---
 layout: default
 title: "Projects"
+description: "Mechanical design, optimization and software projects by Siam Shakil."
 permalink: /projects/
 ---
-<div class="list-page-header">
-  <div class="list-page-inner">
-    <span class="breadcrumb"><a href="{{ '/' | relative_url }}">← Home</a></span>
-    <h1 class="list-page-title">All Projects</h1>
-  </div>
-</div>
-<div class="container" style="padding-bottom:5rem;">
-  <div class="projects-list">
+<div class="page-head container"><h1>Projects</h1></div>
+<div class="container page-body">
+  <div class="cards">
     {% assign sorted_projects = site.projects | sort: 'order' %}
-    {% for project in sorted_projects %}
-    <div class="project-item">
-      <span class="project-index">P.{{ forloop.index }}</span>
-      <div class="project-content">
-        <h3 class="project-title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
-        <p class="project-desc">{{ project.excerpt | strip_html | truncate: 220 }}</p>
-        <div class="project-tags">
-          {% for tag in project.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
-        </div>
-      </div>
-      <div class="project-meta">
-        <p class="project-year">{{ project.year }}</p>
-        <p class="project-status">{{ project.status }}</p>
-      </div>
-    </div>
-    {% endfor %}
+    {% for project in sorted_projects %}{% if forloop.first %}{% include project-card.html project=project featured=true level=2 eager=true %}{% else %}{% include project-card.html project=project featured=false level=2 eager=false %}{% endif %}{% endfor %}
   </div>
 </div>

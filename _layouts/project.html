@@ -2,19 +2,14 @@
 layout: default
 ---
 <div class="single-header">
-  <div class="single-meta">
-    <span class="breadcrumb"><a href="{{ '/projects/' | relative_url }}">← All Projects</a></span>
-    <h1 class="single-title">{{ page.title }}</h1>
-    <div class="single-subline">
-      <span class="mono muted" style="font-size:var(--sz-xs);">{{ page.year }}</span>
-      {% if page.status %}<span class="project-status" style="margin:0;">{{ page.status }}</span>{% endif %}
-    </div>
-    {% if page.tags %}
-    <div class="project-tags" style="margin-bottom:3rem;">
-      {% for tag in page.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
-    </div>
-    {% endif %}
-  </div>
+  <a class="back" href="{{ '/projects/' | relative_url }}">All projects</a>
+  <h1>{{ page.title }}</h1>
+  <dl class="title-block title-block--project">
+    <div><dt>Year</dt><dd>{{ page.year }}</dd></div>
+    <div><dt>Type</dt><dd>{{ page.status }}</dd></div>
+    <div><dt>Methods</dt><dd>{{ page.tags | join: ", " }}</dd></div>
+    <div><dt>Evidence</dt><dd>{{ page.evidence }}</dd></div>
+  </dl>
 </div>
 <article class="single-content">
   {{ content }}

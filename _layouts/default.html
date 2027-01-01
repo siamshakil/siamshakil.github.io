@@ -3,9 +3,12 @@
 <head>
   {% include head.html %}
 </head>
-<body>
+<body id="top">
+  <a href="#main" class="skip-link">Skip to content</a>
   {% include nav.html %}
+  <main id="main" tabindex="-1">
   {{ content }}
+  </main>
   {% include footer.html %}
 </body>
 </html>

@@ -2,6 +2,7 @@
 title: "The Current Landscape of EV Adoption in Bangladesh"
 tags: [EV, "BD Market", Strategy]
 excerpt: "Bangladesh already runs one of the largest electric fleets in the region - it just isn't the one the headlines talk about. A short read on where adoption actually is, and the challenges that have to be solved next."
+note: "Written in March 2025. Policy, duties and the vehicle counts have moved since: the <a href=\"/writing/2025/05/ev-tech-business/\">EV field guide</a> has figures as of December 2026."
 ---
 
 Bangladesh is often described as being at the *start* of its EV journey. That framing is misleading. The

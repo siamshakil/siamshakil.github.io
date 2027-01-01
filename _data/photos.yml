@@ -1,4 +1,18 @@
-# Optional alt text / descriptions for assets/photos/, keyed by exact filename.
+# Alt text for assets/photos/, keyed by exact filename.
 # Photos without an entry get "Photograph N of M by <name>".
-# Example:
-# "01.jpg": "What the photo shows, where it was taken"
+
+"01.jpg": "Orange sunset over a beach, with three ships on the horizon"
+"02.jpg": "Three sparrows on the road beside a yellow and black kerb"
+"03.jpg": "Smiling man with a white beard in front of a pile of stacked branches"
+"04.jpg": "A small green plant growing out of an old brick wall"
+"05.jpg": "An insect on cracked yellow earth"
+"07.jpg": "Tree trunk pushing up through mossy brick paving"
+"08.jpg": "Blue tractor and loaded trailer on a shaded village road"
+"09.jpg": "Steps climbing a grassy hill at night under a beam of light"
+"10.jpg": "A lone figure beside a small tree, lit against black"
+"11.jpg": "Three birds on power lines against a pale sky"
+"12.jpg": "Night road with a bright light behind trees and power lines, in black and white"
+"13.jpg": "Toads on a crumbling concrete ledge, in black and white"
+"14.jpg": "Fish in a round glass bowl between potted plants, in black and white"
+"15.jpg": "Pigeon perched on a ledge against a bare wall"
+"DSC2189.JPG": "Terracotta relief panels on the base of an old temple"
