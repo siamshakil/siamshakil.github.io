@@ -1,0 +1,37 @@
+{% comment %} Structured data for search engines: who the site belongs to, and article details on posts {% endcomment %}
+{% assign a = site.author %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "{{ '/' | absolute_url }}#person",
+      "name": {{ a.name | jsonify }},
+      "url": "{{ '/' | absolute_url }}",
+      "jobTitle": {{ a.job_title | jsonify }},
+      "description": {{ site.description | jsonify }},
+      "worksFor": { "@type": "Organization", "name": {{ a.employer | jsonify }} },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": {{ a.university | jsonify }} },
+      "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" },
+      "sameAs": [{{ a.linkedin | jsonify }}, {{ a.github | split: "?" | first | jsonify }}, {{ a.blog | jsonify }}]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "{{ '/' | absolute_url }}#website",
+      "name": {{ site.title | jsonify }},
+      "url": "{{ '/' | absolute_url }}",
+      "publisher": { "@id": "{{ '/' | absolute_url }}#person" }
+    }{% if page.layout == 'post' %},
+    {
+      "@type": "BlogPosting",
+      "headline": {{ page.title | jsonify }},
+      "description": {{ page.excerpt | strip_html | strip_newlines | jsonify }},
+      "url": "{{ page.url | absolute_url }}",
+      "datePublished": "{{ page.date | date_to_xmlschema }}",
+      "dateModified": "{{ page.updated | default: page.date | date_to_xmlschema }}",
+      "author": { "@id": "{{ '/' | absolute_url }}#person" }
+    }{% endif %}
+  ]
+}
+</script>
