@@ -7,14 +7,14 @@ tags: ["Human-AI co-design", "Package layout", "Sheet metal", "Design for manufa
 excerpt: "A four-seat electric car for Dhaka, designed with Claude: 209 laser-cut and folded steel parts built around the battery and drive unit of a donor car."
 evidence: "Full CAD and early simulation, not built"
 summary: "A four-seat electric car for Dhaka, designed with Claude. 209 laser-cut, folded steel parts carry the battery, motor and suspension of a donor car."
-image: /assets/images/projects/magpie-exploded.webp
-image_small: /assets/images/projects/magpie-exploded-900.webp
-image_alt: "Exploded view of a folded-steel EV: blue floor and front, green rear, tan pillars, purple roof, seats, battery and drive unit"
-image_w: 1994
-image_h: 1080
+image: /assets/images/projects/magpie-hero.webp
+image_small: /assets/images/projects/magpie-hero-900.webp
+image_alt: "Folded-steel EV body on its wheels: blue floor and front, green rear, gray pillars and roof, battery in the floor"
+image_w: 2000
+image_h: 1333
 ---
 
-{% include figure.html name="magpie-exploded" w="1994" h="1080" wide=true eager=true alt="Exploded view of the Magpie body and running gear with the outer shell hidden" points="1250,800,1330,950,Side sill: folded steel box section beside the battery;1330,548,1560,730,Orange adapter plates: the only parts that carry donor bolt holes;1480,520,1700,400,Rear drive unit from the donor car;700,350,560,250,Pillars and roof rails: folded sections;1130,265,960,130,Roof panel with cross bows;400,930,190,1000,Radiator and front bumper beam" %}
+{% include figure.html name="magpie-hero" w="2000" h="1333" wide=true eager=true alt="Magpie with its outer panels hidden: a folded-steel body on four wheels with the battery in the floor" points="690,655,430,800,Battery: flat in the floor;760,870,640,1030,Side sill: folded box section beside the battery;1340,420,1500,290,Pillars and roof rails: folded sections;330,240,170,150,Rear structure around the drive unit;1480,722,1650,560,Front towers above the springs;1690,1060,1860,1180,Front bumper beam and radiator" caption="Outer panels, doors, seats and glass hidden. Blue: floor and front. Green: rear. Gray: pillars and roof. Orange: adapter plates." %}
 
 Modern car bodies are pressed in large, costly tools. Magpie asks what an electric car looks like if every body part must come from flat sheet, a laser cutter and a press brake, and
 the hardest parts come from a car already on sale in Bangladesh.
@@ -71,6 +71,8 @@ that gives an adult usable foot room in the back.
 Each of the 209 parts has a flat cutting file, and every bend is made on a press brake. There are no pressed
 panels in the structure.
 
+{% include figure.html name="magpie-fold" w="2000" h="790" wide=true alt="The same green steel part shown three times: flat with four bend lines, folded into a box shape, and fitted to its neighbors" points="250,580,250,380,Cut flat by laser;1000,270,1000,130,Folded along four bend lines;1400,150,1300,70,In place with its neighbors" caption="One part from flat sheet to assembly." %}
+
 <div class="sheet-table" role="region" aria-label="Steel grades" tabindex="0">
 <table>
 <thead><tr><th scope="col">Steel</th><th scope="col">Thickness</th><th scope="col">Different parts</th><th scope="col">On the car</th></tr></thead>
@@ -85,18 +87,18 @@ panels in the structure.
 
 The joints are specified too: 3,647 spot welds, 1,008 plug welds and about 164 m of seam weld.
 
+{% include figure.html name="magpie-sill" w="2000" h="1263" wide=true alt="Cut through the side of the car, showing the folded floor and sill beside the battery, with the guard below" points="600,350,520,160,Folded floor above the battery;1450,210,1360,80,Sill box: folded sections that overlap;1863,780,1900,1090,Zigzag insert folded to fit the outer sill;540,870,400,780,Battery;1000,790,930,570,Adapter plate at a battery mount;900,1060,900,1190,Guard: 12 mm sandwich panel with a 12 mm gap" caption="Cut through one side of the car. Every blue and gold part starts as flat sheet." %}
+
 ## Donor parts bolt on
 
-There was no donor car to measure, so the donor shapes and hole positions are estimates. That risk is kept
-out of the body: 41 bolt-on adapter plates, in orange, carry every donor bolt hole. If a hole is wrong, the
+There was no donor car to measure, so the donor shapes and hole positions are estimates.
+
+{% include figure.html name="magpie-exploded" w="2000" h="1333" wide=true alt="Exploded view: the steel body lifted off the battery, guard, rear drive unit and front suspension, with orange adapter plates between them" points="1130,222,1340,110,Folded-steel body;1230,768,1430,710,Adapter plates between the body and donor parts;1080,870,1240,930,Battery: kept whole;720,960,600,1090,Battery guard: sandwich panel;570,690,470,860,Rear drive unit and suspension;1330,1165,1430,1255,Front subframe with steering and suspension" %}
+
+That risk is kept out of the body: 41 bolt-on adapter plates, in orange, carry every donor bolt hole. If a hole is wrong, the
 fix should be a new plate, not a new body.
 
-<div class="figure-pair">
-{% include figure.html name="magpie-front-corner" w="1020" h="765" size="310px" alt="Front corner with a blue coil spring, wishbones, radiator and an orange adapter plate" caption="Front corner: wishbones and spring on an orange plate." %}
-{% include figure.html name="magpie-rear-drive" w="1200" h="750" size="310px" alt="Rear view from below of the drive unit in its subframe, with orange plates at each mount" caption="Rear drive unit and subframe, seen from below." %}
-</div>
-
-{% include figure.html name="magpie-underbody" w="1900" h="840" wide=true alt="View of the car from below, showing the flat battery guard between the front and rear subframes" caption="From below, with the front and rear undertrays hidden: front subframe, battery guard, rear drive unit." %}
+{% include figure.html name="magpie-joint" w="2000" h="1290" wide=true alt="Cut through a bolted joint: folded body steel, an orange adapter plate, a yellow shim and a gray donor part" points="750,310,620,70,Folded body section with ribs;1725,470,1890,400,Weld nut: fixes the plate to the body;330,740,190,880,Adapter plate: holds the donor bolt hole;1225,670,1000,770,Shim: sets the height;1290,780,980,960,Donor bolt: passes through an opening in the body;1430,1080,1620,1030,Donor part" caption="Cut through one adapter plate joint." %}
 
 ## Who did what
 
