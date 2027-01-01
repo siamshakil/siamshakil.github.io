@@ -24,6 +24,9 @@ author:
   blog: "https://substack.com/@methodandfolly"
   cv_path: "/assets/cv-siamshakil.pdf"
 
+# Proves site ownership to Google Search Console. Removing it ends the verification.
+google_site_verification: "1ZDKLQaUCotnFLB6kVIMROXiEbqmMAOFvTn0IW-EfB0"
+
 # Collections - this is what turns folders into structured content
 collections:
   projects:
