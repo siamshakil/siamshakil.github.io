@@ -33,7 +33,7 @@ layout: default
       <h3 class="table-title">Credentials and awards</h3>
       <ul class="credentials">
         {% for c in site.data.credentials %}
-        <li><span class="cred-name">{{ c.name }}</span><span class="cred-issuer">{{ c.issuer }}</span>{% if c.result %}<strong class="cred-result">{{ c.result }}</strong>{% endif %}</li>
+        <li><span class="cred-name">{{ c.name }}</span><span class="cred-issuer">{{ c.issuer }}{% if c.project %}, for <a href="{{ c.link | relative_url }}">{{ c.project }}</a>{% endif %}</span>{% if c.result %}<strong class="cred-result">{{ c.result }}</strong>{% endif %}</li>
         {% endfor %}
       </ul>
     </div>
@@ -41,14 +41,14 @@ layout: default
 </section>
 
 <section id="skills" class="section container">
-  <div class="section-head"><span class="balloon" aria-hidden="true">2</span><h2>Skills</h2><p>Underlined skills link to work that uses them.</p></div>
+  <div class="section-head"><span class="balloon" aria-hidden="true">2</span><h2>Skills</h2><p>Skills with an arrow link to work that uses them.</p></div>
   <div class="skills-grid">
     {% for domain in site.data.skills %}
     <div class="skill-group">
       <h3>{{ domain.domain }}</h3>
       <ul>
         {% for skill in domain.items %}
-        <li>{% if skill.link %}<a href="{{ skill.link | relative_url }}">{{ skill.name }}</a>{% else %}{{ skill.name }}{% endif %}</li>
+        <li>{% if skill.link %}<a href="{{ skill.link | relative_url }}">{{ skill.name }}<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5l7-7M4 2.5h5.5V8" /></svg></a>{% else %}{{ skill.name }}{% endif %}</li>
         {% endfor %}
       </ul>
     </div>

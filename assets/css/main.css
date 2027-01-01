@@ -154,7 +154,9 @@ mark { color: var(--on-mark); background: linear-gradient(177deg, transparent 8%
 .skill-group { background: var(--sheet); padding: 20px 22px 24px; }
 .skill-group h3 { font-size: 1.25rem; margin-bottom: 10px; }
 .skill-group li { padding: 3px 0; line-height: 1.45; }
-.skill-group a { color: inherit; text-decoration-color: var(--orange); text-decoration-thickness: 2px; }
+.skill-group a { color: inherit; text-decoration: none; }
+.skill-group a:hover { text-decoration: underline; text-decoration-thickness: 1.5px; }
+.skill-group a svg { display: inline-block; width: 0.7em; height: 0.7em; margin-left: 0.4em; fill: none; stroke: var(--grey); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
 /* ── PROJECT CARDS ──────────────────────────────────────── */
 .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }

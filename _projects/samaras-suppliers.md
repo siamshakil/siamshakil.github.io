@@ -15,6 +15,9 @@ image_h: 480
 
 ![Samaras Suppliers drop box](/assets/images/projects/samaras-suppliers.webp){: width="640" height="480"}
 
+This design was **2nd runner-up in the ASME Student Challenge: Designing for Social Impact** (2019), run by GrabCAD,
+Siemens and ASME.
+
 The model is named **Samaras Suppliers** after the samara seed: like a maple seed, it has wings, and
 while free-falling it rotates - which slows the descent and helps it land safely, decreasing the impact
 velocity.
