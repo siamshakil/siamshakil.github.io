@@ -3,46 +3,33 @@ title: "Topology-optimized robotic arm"
 order: 4
 year: 2019
 status: "Topology optimization"
-tags: ["Topology Optimization", "SIMP", "Robotics", "FEA"]
-excerpt: "Weight reduction of an industrial robot arm using SIMP-based topology optimization - 40% lighter than the baseline. The manipulator was designed to drill soil and extract a sample without changing attachments."
+tags: ["Topology optimization", "SIMP", "Robotics", "FEA"]
+excerpt: "The upper arm of an industrial robot, redesigned with SIMP topology optimization: 40% lighter than the baseline in simulation. The robot was designed to drill soil and collect a sample without changing attachments."
 evidence: "Simulation"
-summary: "A robot arm redesigned with SIMP topology optimization: 40% lighter than the baseline. Designed to drill soil and collect the sample without changing attachments."
+summary: "A robot arm redesigned with topology optimization: 40% lighter than the baseline in simulation. Designed to drill soil and collect the sample without changing attachments."
 image: /assets/images/projects/robotic-hand-arm.webp
+image_small: /assets/images/projects/robotic-hand-arm-900.webp
 image_alt: "Render of an orange industrial robot arm with an organic, cut-out upper arm"
 image_w: 1257
 image_h: 944
 ---
 
-![Topology-optimized robotic arm](/assets/images/projects/robotic-hand-arm.webp){: width="1257" height="944"}
+{% include figure.html name="robotic-hand-arm" w="1257" h="944" eager=true alt="Render of an orange industrial robot arm with an organic, cut-out upper arm" %}
 
-The objective was to **reduce weight from the arm of an industrial robot** to increase efficiency while
-retaining the strength. The manipulator was designed to handle two tasks - **drilling soil and extracting
-a sample** - without changing the attachments.
+The goal was to take weight out of the arm of an industrial robot while keeping it stiff. The robot was designed
+for two jobs, **drilling soil and extracting a sample**, without changing attachments.
 
-The result was a **40% weight reduction** from the base design, achieved with the **SIMP** topology
-optimization method.
+The optimized arm came out **40% lighter** than the baseline design in simulation.
 
-![Baseline arm vs topology-optimized arm](/assets/images/projects/robotic-hand-topology.webp){: width="1400" height="1045"}
+{% include figure.html name="robotic-hand-topology" w="1400" h="1045" alt="Three renders: the complete robot, the solid baseline arm and the optimized arm with large openings" points="590,520,500,330,Baseline arm: solid;1010,560,930,330,Optimized arm: material kept along the load paths;185,395,320,200,Optimized arm fitted to the robot" caption="Before and after, with the complete robot behind." %}
 
-## What topology optimization is
+## How the shape was found
 
-Topology optimization is a mathematical method that decides *where to put material* inside a given design
-space, for a defined set of loads, supports, and constraints, so that performance is maximised and mass is
-minimised. Unlike sizing or shape optimization - which tweak the dimensions of an existing form -
-topology optimization can change the fundamental layout, producing the organic, load-path-following
-geometry typical of optimised parts.
+I used **SIMP** (Solid Isotropic Material with Penalization), a method that gives each finite element a density
+between empty and solid and removes material where it adds little stiffness. It looks for the stiffest shape within
+a set amount of material.
 
-## The SIMP method
+## What the result does and does not show
 
-The approach used here is **SIMP - Solid Isotropic Material with Penalization**, the most widely used
-topology-optimization scheme:
-
-- The design space is divided into finite elements, and each element is given a **density variable between
-  0 (void) and 1 (solid)**.
-- A **penalization exponent** (typically *p* = 3) makes intermediate "grey" densities inefficient, pushing
-  the solution toward a clean solid-or-void layout that is actually manufacturable.
-- The optimiser iterates using **sensitivity analysis**, minimising compliance (i.e. maximising stiffness)
-  subject to a **volume-fraction constraint** - the target amount of material allowed.
-
-The outcome is a structure that carries the load along the most efficient paths, which is how the
-optimised arm could shed 40% of its weight with strength as a design objective.
+The 40% is a mass saving at the design stage. SIMP optimizes stiffness, so it does not prove strength on its own.
+Peak stress and fatigue need separate checks before an arm like this is made.

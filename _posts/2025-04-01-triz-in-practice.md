@@ -1,10 +1,10 @@
 ---
 title: "TRIZ in Practice: Resolving Contradictions in Product Design & Business"
 tags: [TRIZ, "Design Methods", Business]
-excerpt: "Most design contradictions are not trade-offs - they're unsolved problems. TRIZ gives a vocabulary for separating what you want from what you currently accept, and the same logic applies to business decisions, not just hardware."
+excerpt: "Many design contradictions are not trade-offs - they're unsolved problems. TRIZ gives a vocabulary for separating what you want from what you currently accept, and the same logic applies to business decisions, not just hardware."
 ---
 
-Most design contradictions are not trade-offs - they are unsolved problems. The difference matters. A
+Many design contradictions are not trade-offs - they are unsolved problems. The difference matters. A
 trade-off says *you can have strength or low weight, pick one*. A contradiction says *you want strength
 and low weight, and you have not yet found the structure that gives you both*. TRIZ (the Theory of
 Inventive Problem Solving) is a vocabulary for telling those two situations apart and for attacking the
@@ -36,31 +36,30 @@ the function delivered with the mechanism removed.
 - **The other way around.** A cooling step was slowing the line. Rather than cooling the part faster, we
   inverted it: pre-chill the tool so the part left the station already within tolerance.
 
-None of these were compromises. In each case the apparent trade-off was a sign we had not yet found the
-right structure.
+In each case we did not have to settle for a middle value. That will not always work: some trade-offs are real,
+and TRIZ is a way to check before accepting one.
 
 ## TRIZ is not only for hardware
 
-The part most engineers miss is that the contradiction framing is domain-independent. Business decisions
-are full of the same structure dressed in different language:
+The contradiction framing also works outside hardware. Business decisions often have the same structure:
 
 - *We want low price and high margin.* (Separate on condition: tiered products, where the entry tier
   defends share and the premium tier carries margin.)
 - *We want fast delivery and low inventory.* (Separate in space: regional buffer stock for fast movers,
   central stock for the long tail.)
-- *We want a standard product and a customised one.* (Separation by system level: a common platform with
+- *We want a standard product and a customized one.* (Separation by system level: a common platform with
   configurable modules - the same logic as TRIZ principle 1, segmentation.)
 
 Altshuller's later work and a body of practitioners extended this explicitly into **Business TRIZ** -
 applying the inventive principles and separation logic to management, marketing, and process problems. The
-moves are identical; only the parameters change.
+moves are similar, but the parameters change.
 
 ## How it sits next to existing methods
 
-TRIZ is not the only structured problem-solving system, and it is worth being honest about where it
-overlaps and where it is distinct:
+TRIZ is not the only structured problem-solving system. This is where it overlaps with others and where it
+differs:
 
-- **Six Sigma / DMAIC** is superb at reducing variation in a known process, but it optimises within the
+- **Six Sigma / DMAIC** is superb at reducing variation in a known process, but it optimizes within the
   current design. It tells you *how well* you are hitting a target, not how to remove the target's
   constraint. TRIZ is for the inventive step that Six Sigma assumes already happened.
 - **Design Thinking** is strong on framing the right human problem and diverging on ideas, but its ideation
@@ -73,6 +72,6 @@ overlaps and where it is distinct:
 - **Blue Ocean Strategy** is, in effect, business contradiction-breaking at the market level - eliminate,
   reduce, raise, create - and reads like Business TRIZ applied to value curves.
 
-The honest summary: TRIZ is the specialist tool for the *inventive* part of problem solving. It does not
-replace these methods; it slots into the one place most of them quietly skip - the moment you are told to
-accept a trade-off and you refuse to.
+TRIZ is the specialist tool for the *inventive* part of problem solving. It does not
+replace these methods; it covers the moment when you are told to accept a trade-off and want to
+check whether you have to.

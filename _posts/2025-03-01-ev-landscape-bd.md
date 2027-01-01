@@ -22,7 +22,7 @@ which makes it one of the largest electric road fleets in South Asia. The journe
 - **E-buses are stuck in pilots.** BRTC trials, often donor-funded, move slowly because depot charging and grid
   stability are unsolved at fleet scale.
 - **Public charging is nascent.** A handful of operators (Electra and a few hotels) run chargers with low
-  utilisation, no interoperability, and slow permitting.
+  utilization, no interoperability, and slow permitting.
 
 ## The challenges that need to be addressed
 
@@ -43,7 +43,10 @@ which makes it one of the largest electric road fleets in South Asia. The journe
 ## The realistic path
 
 The lesson from comparable markets - India, Vietnam, Pakistan - is consistent: **start with commercial fleets,
-not private cars.** The total-cost-of-ownership saving for rickshaws, buses, and last-mile delivery is 30-50%
-over three years, and fleets are anchor customers who justify charging investment. Bangladesh does not have an
+not private cars.** Fleet vehicles run all day, so savings on energy and maintenance add up
+faster than in a private car. For three-wheelers, the operator-level estimates in the
+[field guide](/writing/2025/05/ev-tech-business/) put three-year costs at roughly BDT 3-5 lakh for an e-rickshaw and
+7-10 lakh for a CNG auto, though the two are not like-for-like. Buses and delivery vans need their own calculation,
+with mileage, financing and battery replacement. Fleets are also anchor customers who justify charging investment. Bangladesh does not have an
 EV *demand* problem. It has an infrastructure-reliability, financing, and standards problem - and those are
 engineering and policy problems, not marketing ones.

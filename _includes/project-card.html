@@ -4,6 +4,7 @@
   <div class="card-text">
     <h{{ include.level | default: 3 }} class="card-title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h{{ include.level | default: 3 }}>
     <p>{{ p.summary }}</p>
+    {% if p.award_short %}<p class="card-award"><strong>{{ p.award_short }}</strong></p>{% endif %}
     <p class="card-meta">{{ p.year }} · {{ p.status }}</p>
   </div>
 </article>

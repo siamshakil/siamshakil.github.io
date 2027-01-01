@@ -7,8 +7,8 @@
     <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
     <nav id="nav-links" class="nav-links" aria-label="Main">
       <a href="{{ '/#about' | relative_url }}">About</a>
-      <a href="{{ '/#skills' | relative_url }}">Skills</a>
       <a href="{{ '/projects/' | relative_url }}"{% if page.url == '/projects/' %} aria-current="page"{% elsif page.url contains '/projects/' %} aria-current="location"{% endif %}>Projects</a>
+      <a href="{{ '/#skills' | relative_url }}">Skills</a>
       <a href="{{ '/writing/' | relative_url }}"{% if page.url == '/writing/' %} aria-current="page"{% elsif page.url contains '/writing/' %} aria-current="location"{% endif %}>Writing</a>
       <a href="{{ '/photos/' | relative_url }}"{% if page.url == '/photos/' %} aria-current="page"{% elsif page.url contains '/photos/' %} aria-current="location"{% endif %}>Photos</a>
       <a href="{{ '/#contact' | relative_url }}">Contact</a>

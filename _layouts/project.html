@@ -9,6 +9,7 @@ layout: default
     <div><dt>Type</dt><dd>{{ page.status }}</dd></div>
     <div><dt>Methods</dt><dd>{{ page.tags | join: ", " }}</dd></div>
     <div><dt>Evidence</dt><dd>{{ page.evidence }}</dd></div>
+    {% if page.award %}<div class="title-block-row"><dt>Award</dt><dd>{{ page.award }}</dd></div>{% endif %}
   </dl>
 </div>
 <article class="single-content">
@@ -17,12 +18,4 @@ layout: default
 {% assign projects = site.projects | sort: 'order' %}
 {% assign next = projects | first %}
 {% for p in projects %}{% if p.url == page.url and forloop.last == false %}{% assign next = projects[forloop.index] %}{% endif %}{% endfor %}
-<div class="single-content">
-  <nav class="next-strip" aria-label="Where to next">
-    <p class="next-project"><span>Next project</span><a href="{{ next.url | relative_url }}">{{ next.title }}</a></p>
-    <p class="actions">
-      <a href="{{ '/#contact' | relative_url }}" class="btn btn--primary js-mail" data-u="{{ site.author.email_user }}" data-d="{{ site.author.email_domain }}">Email me</a>
-      <a href="{{ site.author.cv_path | relative_url }}" class="btn">CV (PDF)</a>
-    </p>
-  </nav>
-</div>
+{% include next-strip.html label="Next project" item=next %}

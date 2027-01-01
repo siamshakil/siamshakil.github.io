@@ -1,0 +1,10 @@
+{%- comment -%} Closing strip on project pages and articles. Params: label, item {%- endcomment -%}
+<div class="single-content">
+  <nav class="next-strip" aria-label="Where to next">
+    <p class="next-project"><span>{{ include.label }}</span><a href="{{ include.item.url | relative_url }}">{{ include.item.title }}</a></p>
+    <p class="actions">
+      <a href="{{ '/#contact' | relative_url }}" class="btn btn--primary js-mail" data-u="{{ site.author.email_user }}" data-d="{{ site.author.email_domain }}">Email me</a>
+      <a href="{{ site.author.cv_path | relative_url }}" class="btn">CV (PDF)</a>
+    </p>
+  </nav>
+</div>

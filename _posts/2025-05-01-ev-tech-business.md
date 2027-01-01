@@ -12,7 +12,7 @@ is an estimate or the sources disagree, it says so. Use the tabs to move between
 **Bangladesh in five lines (December 2026)**
 
 - **The EV market is three-wheelers.** Over a million battery rickshaws run today; formal four-wheel EVs number in the hundreds (BRTA: 669 registered EVs, May 2026).
-- **Policy turned in 2026.** The FY27 budget cut total tax on EV cars up to $25k from 93% to 64% and on chargers from 39.75% to zero; October's e-rickshaw rules make registration mandatory in city corporations.
+- **Policy turned in 2026.** Total tax on imported EV cars up to $25k fell from 93% to 64% for FY27, according to the revenue board's (NBR) tables. The budget also proposed cutting the tax on chargers from 39.75% to zero; October's e-rickshaw rules make registration mandatory in city corporations.
 - **Charging is the bottleneck.** Somewhere between 14 and 112 public stations exist, depending on the count, against a 1,200-station target for 2030.
 - **LFP is the default chemistry** - cheapest pack ($81/kWh average in 2025), tolerant of heat, no cobalt. Sodium-ion is next to watch.
 - **The case is strongest in commercial fleets**, where running costs dominate - but financing and battery quality decide who wins.
@@ -61,17 +61,17 @@ is an estimate or the sources disagree, it says so. Use the tabs to move between
     <tr><td>Installed cost (indicative)*</td><td>$500-3,000</td><td>$25,000-60,000</td><td>$80,000-250,000+</td></tr>
     <tr><td>Battery stress</td><td>Low</td><td>Medium-High</td><td>High (thermal-critical)</td></tr>
     <tr><td>Use case</td><td>Overnight home / fleet depot</td><td>Destination, depot</td><td>Highway, transit hub</td></tr>
-    <tr><td>Payback (indicative)*</td><td>2-3 years</td><td>4-6 years</td><td>6-10 years</td></tr>
   </table></div>
-  <p class="evk-note">* Western installed-cost ranges; Chinese hardware is markedly cheaper, and payback depends almost entirely on utilisation and tariff. Treat as orders of magnitude, not quotes.</p>
+  <p class="evk-note">* Western installed-cost ranges; Chinese hardware is markedly cheaper. Treat as orders of magnitude, not quotes.</p>
+  <div class="evk-callout amber"><b>Payback depends on use and margin.</b> Simple payback = installed cost ÷ (energy sold per day × margin per kWh × 365). Illustration, not market data: a $40,000 charger earning $0.05 per kWh pays back in about 22 years at 100 kWh a day and about 4.4 years at 500 kWh a day, before maintenance and financing.</div>
 
   <h3 class="evk-h3">Charging business models</h3>
   <div class="evk-bm"><span class="evk-bm-t">CPO - own &amp; operate</span><span class="evk-bm-b">Own the chargers and sell energy at a margin over the grid rate. Most capital-intensive: needs grid connection, permits, land. In Bangladesh the charging tariff is set by BERC and the operator cannot change it, which caps the margin. <i>Tesla Supercharger, Ionity, BYD Flash.</i></span></div>
-  <div class="evk-bm"><span class="evk-bm-t">EVSE manufacturer / distributor</span><span class="evk-bm-b">Sell hardware to CPOs, fleets, property owners; margin grows with service add-ons (warranty, OCPP back-end, maintenance). Bangladesh's FY27 budget cut total tax on chargers to zero. <i>ABB, Webasto, Star Charge.</i></span></div>
+  <div class="evk-bm"><span class="evk-bm-t">EVSE manufacturer / distributor</span><span class="evk-bm-b">Sell hardware to CPOs, fleets, property owners; margin grows with service add-ons (warranty, OCPP back-end, maintenance). Bangladesh's FY27 budget proposed zero tax on chargers. <i>ABB, Webasto, Star Charge.</i></span></div>
   <div class="evk-bm"><span class="evk-bm-t">Charging-as-a-Service (CaaS)</span><span class="evk-bm-b">Provider funds and owns the hardware; the host gets installation plus a revenue share. Removes the host's capital barrier - a fit for malls, hotels and fuel stations.</span></div>
   <div class="evk-bm"><span class="evk-bm-t">Fleet energy management (software)</span><span class="evk-bm-b">Charging-management and fleet software: load balancing, scheduling, billing. Recurring revenue. <i>ChargePoint, Monta, Virta.</i></span></div>
-  <div class="evk-bm"><span class="evk-bm-t">Battery swap / battery-as-a-service</span><span class="evk-bm-b">Rider pays per swap or by subscription; the operator owns the battery, taking it out of the vehicle price. Hard part: standardising packs across vehicle makers. BERC is considering a separate tariff for swap stations. <i>Tiger New Energy (BD, three-wheelers), Gogoro, NIO.</i></span></div>
-  <div class="evk-bm"><span class="evk-bm-t">Bidirectional charging (V2G / V2H)</span><span class="evk-bm-b">Parked EVs sell power back to the grid or run a building. OCPP 2.1 (2025) and ISO 15118-20 standardise it; commercial value needs a tariff that pays for grid services - not yet in Bangladesh.</span></div>
+  <div class="evk-bm"><span class="evk-bm-t">Battery swap / battery-as-a-service</span><span class="evk-bm-b">Rider pays per swap or by subscription; the operator owns the battery, taking it out of the vehicle price. Hard part: standardizing packs across vehicle makers. BERC is considering a separate tariff for swap stations. <i>Tiger New Energy (BD, three-wheelers), Gogoro, NIO.</i></span></div>
+  <div class="evk-bm"><span class="evk-bm-t">Bidirectional charging (V2G / V2H)</span><span class="evk-bm-b">Parked EVs sell power back to the grid or run a building. OCPP 2.1 (2025) and ISO 15118-20 standardize it; commercial value needs a tariff that pays for grid services - not yet in Bangladesh.</span></div>
 
   <div class="evk-callout amber"><b>Bangladesh grid challenge:</b> load shedding and voltage swings call for chargers with wide input tolerance and some buffering. Rooftop solar plus a stationary battery (often second-life EV packs) at depots is a practical hedge.</div>
 </section>
@@ -169,7 +169,7 @@ is an estimate or the sources disagree, it says so. Use the tabs to move between
   <div class="evk-cards">
     <div class="evk-card c"><span class="evk-lbl">Battery rickshaws</span><span class="evk-val">1M+ (est.)</span><span class="evk-cs">Estimates vary widely; registration mandatory in city corporations from Oct 2026</span></div>
     <div class="evk-card a"><span class="evk-lbl">Registered EVs</span><span class="evk-val">669</span><span class="evk-cs">BRTA, May 2026 - battery rickshaws not counted</span></div>
-    <div class="evk-card b"><span class="evk-lbl">Tax on EV cars ≤$25k</span><span class="evk-val">93% → 64%</span><span class="evk-cs">Total tax incidence, FY27 budget (June 2026)</span></div>
+    <div class="evk-card b"><span class="evk-lbl">Tax on EV cars ≤$25k</span><span class="evk-val">93% → 64%</span><span class="evk-cs">Total tax incidence, NBR table for FY27</span></div>
     <div class="evk-card d"><span class="evk-lbl">Public charging</span><span class="evk-val">14-112</span><span class="evk-cs">Stations, depending on the count · target 1,200 by 2030</span></div>
   </div>
 
@@ -178,7 +178,7 @@ is an estimate or the sources disagree, it says so. Use the tabs to move between
     <tr><th>When</th><th>What</th><th>Why it matters</th></tr>
     <tr><td>2021</td><td>Automobile Industry Development Policy</td><td>Aims to make most vehicles electric by 2030, as reported at the time</td></tr>
     <tr><td>2023-24</td><td>EV charging guideline (Power Division)</td><td>Charging tariff set by BERC (reported Tk 7.6-10/kWh), not by the operator</td></tr>
-    <tr><td>Jun 2026</td><td>FY27 budget</td><td>EV car tax cut; chargers to zero tax; e-bus/e-truck incentives to June 2030; higher taxes on fuel vehicles</td></tr>
+    <tr><td>Jun 2026</td><td>FY27 budget</td><td>EV car tax cut; zero tax on chargers proposed; e-bus/e-truck incentives to June 2030; higher taxes on fuel vehicles</td></tr>
     <tr><td>Oct 2026</td><td>E-rickshaw rules</td><td>Mandatory registration (5-year, QR plate, Tk 8-10k), BUET-standard fitness check, 12-year life, banned from highways and major bus routes</td></tr>
   </table></div>
 
@@ -189,7 +189,7 @@ is an estimate or the sources disagree, it says so. Use the tabs to move between
     <tr><td>Battery swap (Tiger New Energy)</td><td><span class="evk-bdg g">Growing</span></td><td>Lithium packs for three-wheelers by subscription; ~$3.5M raised incl. ADB Ventures</td></tr>
     <tr><td>Passenger EVs</td><td><span class="evk-bdg a">Early</span></td><td>FY27 tax cut helps, but mostly higher-income buyers; charging is thin</td></tr>
     <tr><td>E-buses</td><td><span class="evk-bdg a">Pilot</span></td><td>Depot charging and grid stability unsolved at fleet scale; import incentives extended to 2030</td></tr>
-    <tr><td>Public charging network</td><td><span class="evk-bdg r">Nascent</span></td><td>Few stations, low utilisation, fixed tariff, unreliable power</td></tr>
+    <tr><td>Public charging network</td><td><span class="evk-bdg r">Nascent</span></td><td>Few stations, low utilization, fixed tariff, unreliable power</td></tr>
     <tr><td>Last-mile delivery fleets</td><td><span class="evk-bdg b">Opportunity</span></td><td>High daily mileage makes the running-cost case; charging and financing are the gaps</td></tr>
   </table></div>
 
@@ -252,7 +252,7 @@ is an estimate or the sources disagree, it says so. Use the tabs to move between
 
 ## Sources
 
-Figures as of December 2026. Bangladesh budget figures are the proposals presented in June 2026; check enacted rates with NBR.
+Figures as of December 2026. The EV car rates come from NBR's FY27 tables: 64.25% up to $25,000 and 80.175% up to $50,000. The charger, e-bus and e-truck measures are budget proposals from June 2026, and I have not confirmed the final rates. Check with NBR before importing.
 
 <details class="sources" markdown="1">
 <summary>Show all sources</summary>
@@ -261,6 +261,7 @@ Figures as of December 2026. Bangladesh budget figures are the proposals present
 - Lithium: [Mysteel - lithium carbonate outlook (Nov 2026)](https://www.mysteel.net/analysis/5150281-lithium-carbonate-in-2027-narrowing-deficit-meets-slowing-demand-growth) · [SMM - H1 2026 review](https://news.metal.com/newscontent/103999641-smm-analysis2026-h1-lithium-carbonate-market-review-and-h2-outlook)
 - Sodium-ion: [CnEVPost - CATL sodium-ion in production cars](https://cnevpost.com/2026/02/05/catl-sodium-batteries-begin-deployment-in-production-passenger-vehicles/) · [Electrek - CATL sodium-ion rollout](https://electrek.co/2026/04/22/catl-launching-sodium-ion-batteries-evs-2026/)
 - Charging: [CnEVPost - BYD 1,500 kW Flash Charging](https://cnevpost.com/2026/03/05/BYD-LAUNCHES-1500-KW-CHARGER-PLANS-20000-STATIONS-YEAR-END/) · [CnEVPost - 10,000 stations](https://cnevpost.com/2026/08/28/byd-flash-charging-10000-stations/) · [Open Charge Alliance - OCPP 2.1](https://openchargealliance.org/ocpp-2-1-is-now-available/)
+- Bangladesh EV car tax: [NBR - hybrid and electric vehicle rates, FY27 (PDF, Bangla)](https://nbr.gov.bd/uploads/budget_at_a_glance/Hybrid_Car_and_Electric_Vehicles_(EV)_Related.pdf)
 - Bangladesh budget: [The Daily Star - tax cuts poised to boost EV market](https://www.thedailystar.net/business/economy/news/tax-cuts-poised-boost-ev-market-4201531) · [Dhaka Tribune - duty cuts](https://www.dhakatribune.com/business/412485/duty-cuts-aim-to-boost-ev-adoption-in-budget) · [TBS - EV investments on budget perks](https://www.tbsnews.net/economy/ev-investments-spark-budget-perks-1487731)
 - Bangladesh e-rickshaw rules: [Dhaka Tribune](https://www.dhakatribune.com/bangladesh/423296/bangladesh-issues-new-e-rickshaw-rules-makes) · [The Daily Star](https://www.thedailystar.net/news/transport/news/battery-powered-rickshaw-registration-now-mandatory-city-corporations-highways-major-bus-routes-4310816) · [Daily Waadaa](https://www.dailywaadaa.com/bangladesh/2026/10/30/bangladesh-moves-to-formalise-e-rickshaw-sector-for-first-time-fixes-12-year-lifespan)
 - Bangladesh charging and registrations: [TBS - power reliability holds back charging](https://www.tbsnews.net/node/1487776) · [Financial Express - swap-station tariff](https://thefinancialexpress.com.bd/national/govt-plans-separate-tariff-structures-for-swapping-batteries) · [Climate Home News - charging worries](https://www.climatechangenews.com/?p=84552) · [MPEMR - EV charging guideline (archived)](https://web.archive.org/web/20240602094537/https://mpemr.gov.bd/assets/uploads/various/1711872073_Electric%20Vehicle%20Charging-english.pdf) · [The Daily Star - Automobile Industry Development Policy](https://www.thedailystar.net/node/2183061) · [CarBarn - EVs in Bangladesh 2026](https://www.carbarn.com.bd/blog/navigating-the-future-the-benefits-and-challenges-of-electric-cars-in-bangladesh)

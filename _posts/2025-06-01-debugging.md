@@ -1,10 +1,10 @@
 ---
-title: "Debugging 🐞"
+title: "Debugging: nine rules, two questions"
 tags: [Debugging, "Problem Solving", Methodology]
-excerpt: "We all face broken systems in our careers, but how we fix them separates the amateurs from the masters. Distilling David J. Agans' nine debugging rules into two core questions you can actually apply."
+excerpt: "We all face broken systems in our careers. Distilling David J. Agans' nine debugging rules into two core questions you can actually apply."
 ---
 
-We all face broken systems in our careers, but how we fix them separates the amateurs from the masters.
+We all face broken systems in our careers, and it is tempting to jump straight to a fix.
 The appeal of the methods presented in David J. Agans' book, *Debugging*, is that they can be adapted to a
 wide range of domains. The process is simple and easy to understand. In fact, most of us subconsciously
 apply these steps in our daily and professional lives already.
@@ -74,7 +74,7 @@ In large organizations, this gets harder. Aligning everyone's attention becomes 
 results seem to matter. Think about the last time you got cut off trying to explain context to senior
 management, or received a vague process-change email that raised more questions than it answered. The
 debugging mindset is partially about solving problems - but it's also about communicating systematically under
-pressure, which is where most people fall apart.
+pressure.
 
 Applying these steps also requires domain-specific tools. A product manager might use empathy mapping to
 understand system failures from the user's perspective. An engineer might use logs and stack traces. The
