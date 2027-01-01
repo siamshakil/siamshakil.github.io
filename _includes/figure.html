@@ -1,0 +1,19 @@
+{%- comment -%}
+  Project picture with optional numbered callouts.
+  name: file in /assets/images/projects/ without .webp (a 900 px wide copy, name-900.webp, must exist)
+  w, h: pixel size. wide=true lets it run wider than the text.
+  points: "x,y,bx,by,Label; ..." in image pixels. x,y is the part, bx,by is where the number sits.
+{%- endcomment -%}
+{%- assign src = '/assets/images/projects/' | append: include.name | append: '.webp' | relative_url -%}
+{%- assign small = '/assets/images/projects/' | append: include.name | append: '-900.webp' | relative_url -%}
+{%- if include.points -%}{%- assign points = include.points | split: ';' -%}{%- endif -%}
+<figure class="figure{% if include.wide %} figure--wide{% endif %}">
+<a class="figure-image" href="{{ src }}" aria-label="Open the full-size picture"><img src="{{ small }}" srcset="{{ small }} 900w, {{ src }} {{ include.w }}w" sizes="{% if include.wide %}(max-width: 1090px) 95vw, 1040px{% else %}(max-width: 680px) 95vw, {{ include.size | default: '640px' }}{% endif %}" width="{{ include.w }}" height="{{ include.h }}" alt="{{ include.alt | escape }}"{% unless include.eager %} loading="lazy"{% endunless %} decoding="async">
+{%- if include.points -%}
+<svg viewBox="0 0 {{ include.w }} {{ include.h }}" aria-hidden="true">{% for p in points %}{% assign q = p | split: ',' %}<path d="M{{ q[0] | strip }} {{ q[1] }}L{{ q[2] }} {{ q[3] }}" /><circle cx="{{ q[0] | strip }}" cy="{{ q[1] }}" r="7" />{% endfor %}</svg>
+{%- for p in points -%}{%- assign q = p | split: ',' -%}<span class="callout" aria-hidden="true" style="left:{{ q[2] | times: 100.0 | divided_by: include.w }}%;top:{{ q[3] | times: 100.0 | divided_by: include.h }}%">{{ forloop.index }}</span>{%- endfor -%}
+{%- endif -%}
+</a>
+{% if include.points %}<ol class="callout-key">{% for p in points %}{% assign q = p | split: ',' %}<li>{{ q[4] }}</li>{% endfor %}</ol>{% endif %}
+{% if include.caption %}<figcaption>{{ include.caption }}</figcaption>{% endif %}
+</figure>

@@ -1,6 +1,6 @@
 {% assign p = include.project %}
 <article class="card{% if include.featured %} card--featured{% endif %}">
-  <div class="card-figure"><img src="{{ p.image | relative_url }}" alt="{{ p.image_alt | escape }}" width="{{ p.image_w }}" height="{{ p.image_h }}"{% unless include.eager %} loading="lazy"{% endunless %} decoding="async"></div>
+  <div class="card-figure"><img src="{{ p.image | relative_url }}"{% if p.image_small %} srcset="{{ p.image_small | relative_url }} 900w, {{ p.image | relative_url }} {{ p.image_w }}w" sizes="(max-width: 680px) 95vw, 640px"{% endif %} alt="{{ p.image_alt | escape }}" width="{{ p.image_w }}" height="{{ p.image_h }}"{% unless include.eager %} loading="lazy"{% endunless %} decoding="async"></div>
   <div class="card-text">
     <h{{ include.level | default: 3 }} class="card-title"><a href="{{ p.url | relative_url }}">{{ p.title }}</a></h{{ include.level | default: 3 }}>
     <p>{{ p.summary }}</p>

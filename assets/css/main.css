@@ -248,6 +248,34 @@ mark { color: var(--on-mark); background: linear-gradient(177deg, transparent 8%
 .single-content pre { background: var(--sheet); border: 1.5px solid var(--ink); padding: 1.1rem; overflow-x: auto; margin-bottom: 1.2rem; }
 .single-content pre code { border: 0; padding: 0; background: none; }
 .single-content img { border: 2px solid var(--ink); border-radius: 12px; margin: 0.5rem 0 1.75rem; background: #fff; }
+.figure { margin: 0.5rem 0 2rem; }
+.figure--wide { width: min(1040px, calc(100vw - 48px)); margin-left: 50%; translate: -50%; }
+.figure-image { position: relative; display: block; color: #15161A; }
+.single-content .figure img { display: block; width: 100%; height: auto; margin: 0; border-radius: 0; }
+.figure-image svg { position: absolute; inset: 2px; width: calc(100% - 4px); height: calc(100% - 4px); pointer-events: none; }
+.figure-image svg path { stroke: #15161A; stroke-width: 1.5; vector-effect: non-scaling-stroke; }
+.figure-image svg circle { fill: #15161A; }
+.callout { position: absolute; width: 32px; height: 32px; margin: -16px 0 0 -16px; display: grid; place-items: center; border: 2px solid #15161A; border-radius: 50%; background: #FFD95A; color: #15161A; font: 600 0.9375rem/1 var(--mono); }
+.single-content .callout-key { list-style: none; margin: 0; counter-reset: key; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 8px 24px; padding: 14px 18px 16px; border: 2px solid var(--ink); border-top: 0; background: var(--sheet); font-size: 1rem; line-height: 1.45; }
+.single-content .callout-key li { counter-increment: key; display: grid; grid-template-columns: 1.6em 1fr; margin: 0; }
+.callout-key li::before { content: counter(key); font: 600 0.9375rem/1.55 var(--mono); color: var(--link); }
+.figure figcaption { margin-top: 10px; font-size: 1rem; line-height: 1.5; color: var(--grey); }
+.figure-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.figure-pair .figure { margin-bottom: 1rem; }
+.figure-pair .figure img { aspect-ratio: 4 / 3; object-fit: cover; }
+.facts { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0 0 1.75rem; border: 2px solid var(--ink); background: var(--sheet); }
+.facts > div { padding: 12px 14px 14px; border-left: 1px solid var(--ink); }
+.facts > div:first-child { border-left: 0; }
+.facts dt { font-size: 0.9375rem; line-height: 1.35; color: var(--grey); }
+.facts dd { font: 800 1.625rem/1.2 var(--display); letter-spacing: -0.02em; }
+.facts > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
+.sheet-table { overflow-x: auto; margin: 0 0 1.75rem; border: 2px solid var(--ink); background: var(--sheet); }
+.sheet-table table { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.4; }
+.sheet-table th, .sheet-table td { padding: 9px 14px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+.sheet-table th { font-weight: 600; }
+.sheet-table thead th { border-bottom: 1.5px solid var(--ink); }
+.sheet-table tbody tr:last-child > * { border-bottom: 0; }
+.sheet-table .pick { background: var(--mid-bg); font-weight: 600; }
 .single-content .dated-note { padding: 14px 18px; background: var(--mid-bg); border: 1.5px solid var(--mid); border-radius: 10px; font-size: 1rem; line-height: 1.55; }
 
 /* ── PHOTOS ─────────────────────────────────────────────── */
@@ -361,6 +389,13 @@ details.sources summary { cursor: pointer; font-weight: 600; color: var(--link);
   .card--featured .card-text { padding: 20px 22px 22px; gap: 10px; }
   .writing-row { grid-template-columns: 1fr; }
   .contact { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .figure--wide { width: calc(100vw - 32px); }
+  .callout { width: 24px; height: 24px; margin: -12px 0 0 -12px; border-width: 1.5px; font-size: 0.75rem; }
+  .figure-pair { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .facts { grid-template-columns: 1fr 1fr; }
+  .facts > div:nth-child(odd) { border-left: 0; }
+  .facts > div:nth-child(n+3) { border-top: 1px solid var(--ink); }
+  .sheet-table th, .sheet-table td { padding: 8px 9px; font-size: 0.9375rem; }
   .next-strip { grid-template-columns: minmax(0, 1fr); }
   .next-strip .actions { border-left: 0; border-top: 1px solid var(--ink); }
   .photo-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
