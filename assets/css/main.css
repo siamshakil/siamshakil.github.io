@@ -290,6 +290,9 @@ html:not(.js) .contact .js-mail { display: none; }
 .facts { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0 0 1.75rem; border: 2px solid var(--ink); background: var(--sheet); }
 .facts > div { padding: 12px 14px 14px; border-left: 1px solid var(--ink); }
 .facts > div:first-child { border-left: 0; }
+.facts--sales { margin: 0; }
+.facts--sales > div { min-width: 0; overflow-wrap: anywhere; hyphens: auto; }
+.sales-title { margin-top: 48px; padding-bottom: 14px; border-bottom: 0; }
 .facts dt { font-size: 0.9375rem; line-height: 1.35; color: var(--grey); }
 .facts dd { font: 800 1.625rem/1.2 var(--display); letter-spacing: -0.02em; }
 .facts > div { display: flex; flex-direction: column-reverse; justify-content: flex-end; }
