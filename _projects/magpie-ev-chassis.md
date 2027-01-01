@@ -35,7 +35,7 @@ reuse off-the-shelf parts wherever possible, and keep the structure simple enoug
   build it again from the files.
 - **Must do:** four doors, four adults, and a 120 mm speed breaker fully loaded.
 - **Range:** at least 420 km on a WLTP-equivalent basis. The model gives 493 km.
-- **Reuse:** battery, drive unit, suspension and brakes come from one mass-produced donor car. Wheels, tyres,
+- **Reuse:** the 82.56 kWh battery (kept whole), drive unit, suspension and brakes come from one mass-produced donor car. Wheels, tyres,
   front seats, lamps and windscreen are off-the-shelf.
 - **Upkeep:** donor parts are production parts, so replacements can be sourced from Chinese OEMs.
 - **Make:** body, doors, adapter plates, glass and trim. By mass, about 61% of the car is bought and 39% is custom-made,
