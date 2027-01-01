@@ -14,7 +14,7 @@ image_w: 2000
 image_h: 1333
 ---
 
-{% include figure.html name="magpie-hero" w="2000" h="1333" wide=true eager=true alt="Magpie with its outer panels hidden: a folded-steel body on four wheels with the battery in the floor" points="690,655,430,800,Battery: flat in the floor;760,870,640,1030,Side sill: folded box section beside the battery;1340,420,1500,290,Pillars and roof rails: folded sections;330,240,170,150,Rear structure around the drive unit;1480,722,1650,560,Front towers above the springs;1690,1060,1860,1180,Front bumper beam and radiator" caption="Outer panels, doors, seats and glass hidden. Blue: floor and front. Green: rear. Gray: pillars and roof. Orange: adapter plates." %}
+{% include figure.html name="magpie-hero" w="2000" h="1333" wide=true eager=true alt="Magpie with its outer panels hidden: a folded-steel body on four wheels with the battery in the floor" points="740,650,430,800,Battery: flat in the floor;650,800,560,1000,Side sill: folded box section beside the battery;1355,432,1500,290,Pillars and roof rails: folded sections;375,255,170,150,Rear structure around the drive unit;1480,740,1650,560,Front towers above the springs;1545,1105,1760,1240,Front bumper beam and radiator" caption="Outer panels, doors, seats and glass hidden. Blue: floor and front. Green: rear. Gray: pillars and roof. Orange: adapter plates." %}
 
 Modern car bodies are pressed in large, costly tools. Magpie asks what an electric car looks like if every body part must come from flat sheet, a laser cutter and a press brake, and
 the hardest parts come from a car already on sale in Bangladesh.
@@ -64,14 +64,14 @@ the car.
 I chose B. It costs half a meter of turning circle and longer cables and pipes, but it is the only layout
 that gives an adult usable foot room in the back.
 
-{% include figure.html name="magpie-section" w="2000" h="700" wide=true alt="Section cut along the middle of the car, showing seats above a flat battery, the rear drive unit and the front bay" points="1150,540,1150,636,Battery: kept whole under a flat floor;850,567,850,636,Guard: 12 mm sandwich panel with a 12 mm gap;460,500,640,636,Rear drive unit: 230 kW;1500,505,1450,636,High-voltage cable to the front;820,490,820,370,Folded floor structure;1982,445,1920,300,Bolt-on front bumper beam" %}
+{% include figure.html name="magpie-section" w="2000" h="700" wide=true alt="Section cut along the middle of the car, showing seats above a flat battery, the rear drive unit and the front bay" points="985,540,985,636,Battery: kept whole under a flat floor;850,567,850,636,Guard: 12 mm sandwich panel with a 12 mm gap;414,493,620,636,Rear drive unit: 230 kW;1500,505,1450,636,High-voltage cable to the front;820,490,820,370,Folded floor structure;1982,445,1920,300,Bolt-on front bumper beam" %}
 
 ## Made to be folded
 
 Each of the 209 parts has a flat cutting file, and every bend is made on a press brake. There are no pressed
 panels in the structure.
 
-{% include figure.html name="magpie-fold" w="2000" h="790" wide=true alt="The same green steel part shown three times: flat with four bend lines, folded into a box shape, and fitted to its neighbors" points="250,580,250,380,Cut flat by laser;1000,270,1000,130,Folded along four bend lines;1400,150,1300,70,In place with its neighbors" caption="One part from flat sheet to assembly." %}
+{% include figure.html name="magpie-fold" w="2000" h="790" wide=true alt="The same green steel part shown three times: flat with four bend lines, folded into a box shape, and fitted to its neighbors" points="430,566,430,330,Cut flat by laser;1010,420,1010,160,Folded along four bend lines;1547,290,1547,610,In place with its neighbors" caption="One part from flat sheet to assembly." %}
 
 <div class="sheet-table" role="region" aria-label="Steel grades" tabindex="0">
 <table>
@@ -87,18 +87,27 @@ panels in the structure.
 
 The joints are specified too: 3,647 spot welds, 1,008 plug welds and about 164 m of seam weld.
 
-{% include figure.html name="magpie-sill" w="2000" h="1263" wide=true alt="Cut through the side of the car, showing the folded floor and sill beside the battery, with the guard below" points="600,350,520,160,Folded floor above the battery;1450,210,1360,80,Sill box: folded sections that overlap;1863,780,1900,1090,Zigzag insert folded to fit the outer sill;540,870,400,780,Battery;1000,790,930,570,Adapter plate at a battery mount;900,1060,900,1190,Guard: 12 mm sandwich panel with a 12 mm gap" caption="Cut through one side of the car. Every blue and gold part starts as flat sheet." %}
+{% include figure.html name="magpie-sill" w="2000" h="1263" wide=true alt="Cut through the side of the car, showing the folded floor and sill beside the battery, with the guard below" points="610,370,520,160,Folded floor above the battery;1395,230,1300,80,Sill box: folded sections that overlap;1720,620,1900,1090,Zigzag insert folded to fit the outer sill;510,830,330,730,Battery;1010,765,930,570,Adapter plate at a battery mount;925,1060,925,1190,Guard: 12 mm sandwich panel with a 12 mm gap" caption="Cut through one side of the car. Every blue and gold part starts as flat sheet." %}
 
 ## Donor parts bolt on
 
 There was no donor car to measure, so the donor shapes and hole positions are estimates.
 
-{% include figure.html name="magpie-exploded" w="2000" h="1333" wide=true alt="Exploded view: the steel body lifted off the battery, guard, rear drive unit and front suspension, with orange adapter plates between them" points="1130,222,1340,110,Folded-steel body;1230,768,1430,710,Adapter plates between the body and donor parts;1080,870,1240,930,Battery: kept whole;720,960,600,1090,Battery guard: sandwich panel;570,690,470,860,Rear drive unit and suspension;1330,1165,1430,1255,Front subframe with steering and suspension" %}
+{% include figure.html name="magpie-exploded" w="2000" h="1333" wide=true alt="Exploded view: the steel body lifted off the battery, guard, rear drive unit and front suspension, with orange adapter plates between them" points="1000,365,1400,200,Folded-steel body;1230,768,1430,710,Adapter plates between the body and donor parts;880,840,1240,930,Battery: kept whole;740,985,600,1110,Battery guard: sandwich panel;575,640,450,830,Rear drive unit and suspension;1385,1130,1500,1255,Front subframe with steering and suspension" %}
 
 That risk is kept out of the body: 41 bolt-on adapter plates, in orange, carry every donor bolt hole. If a hole is wrong, the
 fix should be a new plate, not a new body.
 
-{% include figure.html name="magpie-joint" w="2000" h="1290" wide=true alt="Cut through a bolted joint: folded body steel, an orange adapter plate, a yellow shim and a gray donor part" points="750,310,620,70,Folded body section with ribs;1725,470,1890,400,Weld nut: fixes the plate to the body;330,740,190,880,Adapter plate: holds the donor bolt hole;1225,670,1000,770,Shim: sets the height;1290,780,980,960,Donor bolt: passes through an opening in the body;1430,1080,1620,1030,Donor part" caption="Cut through one adapter plate joint." %}
+{% include figure.html name="magpie-joint" w="2000" h="1290" wide=true alt="Cut through a bolted joint: folded body steel, an orange adapter plate, a yellow shim and a gray donor part" points="1020,300,780,70,Folded body section with ribs;1725,470,1890,400,Weld nut: fixes the plate to the body;1050,651,860,840,Adapter plate: holds the donor bolt hole;1376,644,1640,770,Shim: sets the height;1311,652,980,980,Donor bolt: passes through an opening in the body;1300,980,1620,1030,Donor part" caption="Cut through one adapter plate joint." %}
+
+The same plates in the full model, front and rear:
+
+<div class="figure-pair">
+{% include figure.html name="magpie-front-corner" w="1020" h="765" size="310px" alt="Front corner with a blue coil spring, wishbones, radiator and an orange adapter plate" caption="Front corner: wishbones and spring on an orange plate." %}
+{% include figure.html name="magpie-rear-drive" w="1200" h="750" size="310px" alt="Rear view from below of the drive unit in its subframe, with orange plates at each mount" caption="Rear drive unit and subframe, seen from below." %}
+</div>
+
+{% include figure.html name="magpie-underbody" w="1900" h="840" wide=true alt="View of the car from below, showing the flat battery guard between the front and rear subframes" caption="From below, with the front and rear undertrays hidden: front subframe, battery guard, rear drive unit." %}
 
 ## Who did what
 
