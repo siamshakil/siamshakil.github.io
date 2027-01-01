@@ -2,10 +2,9 @@
 
 - domain: "3D modeling and drafting"
   items:
-    - name: "Explicit and parametric modeling (SolidWorks, NX, Rhino 3D)"
+    - name: "Explicit and parametric modeling (SolidWorks, NX, AutoCAD, Rhino 3D)"
     - name: "Algorithmic and implicit modeling (Grasshopper, nTop)"
     - name: "Polygon and mesh modeling (Blender, 3ds Max)"
-    - name: "2D drafting (AutoCAD)"
     - name: "R&D and commercial item data management (PDM, PLM)"
 
 - domain: "Analysis"
