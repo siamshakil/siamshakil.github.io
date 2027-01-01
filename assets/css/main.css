@@ -223,6 +223,13 @@ mark { color: var(--on-mark); background: linear-gradient(177deg, transparent 8%
 .single-header, .single-content { max-width: calc(58ch + 48px); margin-inline: auto; padding-inline: 24px; font-size: 1.125rem; }
 .single-header { padding-top: clamp(2rem, 5vw, 3.5rem); padding-bottom: 2rem; }
 .single-header h1 { font-size: clamp(2.125rem, 5vw, 3.25rem); margin-top: 1rem; }
+.next-strip { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; margin-top: 3.5rem; background: var(--sheet); border: 2px solid var(--ink); }
+.next-strip .next-project { position: relative; margin: 0; padding: 16px 18px 18px; }
+.next-project span { display: block; font: 500 0.8125rem/1.3 var(--mono); color: var(--grey); }
+.next-project a { display: block; margin-top: 4px; font: 800 1.375rem/1.2 var(--display); letter-spacing: -0.02em; color: var(--ink); text-decoration: none; }
+.next-project a::after { content: ""; position: absolute; inset: 0; }
+.next-project:hover a { text-decoration: underline; text-decoration-color: var(--orange); text-decoration-thickness: 3px; }
+.next-strip .actions { align-self: stretch; align-items: center; margin: 0; padding: 16px 20px 16px 18px; border-left: 1px solid var(--ink); }
 .back { display: inline-flex; align-items: center; min-height: 32px; font-size: 1rem; font-weight: 600; }
 .single-meta { display: flex; flex-wrap: wrap; gap: 2px 20px; margin-top: 1rem; color: var(--grey); font-size: 1rem; }
 .title-block--project { grid-template-columns: 0.6fr 1fr 1.6fr 1.2fr; margin-top: 1.75rem; }
@@ -354,6 +361,8 @@ details.sources summary { cursor: pointer; font-weight: 600; color: var(--link);
   .card--featured .card-text { padding: 20px 22px 22px; gap: 10px; }
   .writing-row { grid-template-columns: 1fr; }
   .contact { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .next-strip { grid-template-columns: minmax(0, 1fr); }
+  .next-strip .actions { border-left: 0; border-top: 1px solid var(--ink); }
   .photo-grid { grid-template-columns: 1fr 1fr; gap: 10px; }
   .lost { grid-template-columns: 1fr; }
   .lost svg { max-width: 260px; }

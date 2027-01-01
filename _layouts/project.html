@@ -14,3 +14,15 @@ layout: default
 <article class="single-content">
   {{ content }}
 </article>
+{% assign projects = site.projects | sort: 'order' %}
+{% assign next = projects | first %}
+{% for p in projects %}{% if p.url == page.url and forloop.last == false %}{% assign next = projects[forloop.index] %}{% endif %}{% endfor %}
+<div class="single-content">
+  <nav class="next-strip" aria-label="Where to next">
+    <p class="next-project"><span>Next project</span><a href="{{ next.url | relative_url }}">{{ next.title }}</a></p>
+    <p class="actions">
+      <a href="{{ '/#contact' | relative_url }}" class="btn btn--primary js-mail" data-u="{{ site.author.email_user }}" data-d="{{ site.author.email_domain }}">Email me</a>
+      <a href="{{ site.author.cv_path | relative_url }}" class="btn">CV (PDF)</a>
+    </p>
+  </nav>
+</div>
