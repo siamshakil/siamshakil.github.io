@@ -48,7 +48,7 @@ layout: default
       <h3>{{ domain.domain }}</h3>
       <ul>
         {% for skill in domain.items %}
-        <li>{% if skill.link %}<a href="{{ skill.link | relative_url }}">{{ skill.name | escape }}<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5l7-7M4 2.5h5.5V8" /></svg></a>{% else %}{{ skill.name | escape }}{% endif %}</li>
+        <li>{% if skill.link %}<a href="{{ skill.link | relative_url }}">{% endif %}<span class="skill-name">{{ skill.name | escape }}{% if skill.link %}<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5l7-7M4 2.5h5.5V8" /></svg>{% endif %}</span>{% if skill.detail %} <span class="skill-detail">{{ skill.detail | escape }}</span>{% endif %}{% if skill.link %}</a>{% endif %}</li>
         {% endfor %}
       </ul>
     </div>

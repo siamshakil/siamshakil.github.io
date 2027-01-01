@@ -153,13 +153,15 @@ mark { color: var(--on-mark); background: linear-gradient(177deg, transparent 8%
 
 /* ── SKILLS ─────────────────────────────────────────────── */
 .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); background: var(--ink); gap: 1px; border: 2px solid var(--ink); }
-.skill-group { background: var(--sheet); padding: 20px 22px 24px; }
-.skill-group h3 { font-size: 1.25rem; margin-bottom: 10px; }
-.skill-group li { padding: 5px 0; line-height: 1.4; }
-.skill-group a { color: inherit; text-decoration: none; }
-.skill-group li:has(a) { padding: 0; }
-.skill-group a { display: block; padding: 5px 0; }
-.skill-group a:hover { text-decoration: underline; text-decoration-thickness: 1.5px; }
+/* Subgrid lines up the four items across the boxes in a row */
+.skill-group { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; background: var(--sheet); padding: 22px 22px 24px; }
+.skill-group h3 { font-size: 1.25rem; margin: 0; }
+.skill-group ul { display: grid; grid-row: span 4; grid-template-rows: subgrid; row-gap: 0; }
+.skill-group li { margin-top: 14px; }
+.skill-group a { display: block; color: inherit; text-decoration: none; }
+.skill-name { display: block; font-weight: 600; line-height: 1.35; }
+.skill-detail { display: block; margin-top: 3px; font-size: 0.875rem; line-height: 1.4; color: var(--grey); }
+.skill-group a:hover .skill-name { text-decoration: underline; text-decoration-thickness: 1.5px; }
 .skill-group a svg { display: inline-block; width: 0.7em; height: 0.7em; margin-left: 0.4em; fill: none; stroke: var(--grey); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
 /* ── PROJECT CARDS ──────────────────────────────────────── */
@@ -326,6 +328,7 @@ details.sources summary { cursor: pointer; font-weight: 600; color: var(--link);
 
 /* ── RESPONSIVE ─────────────────────────────────────────── */
 @media (max-width: 960px) {
+  .skills-grid { grid-template-columns: 1fr 1fr; }
   .about-grid { grid-template-columns: 1fr; gap: 40px; }
   .title-block { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .title-block > div:nth-child(odd) { border-left: 0; }
@@ -344,8 +347,7 @@ details.sources summary { cursor: pointer; font-weight: 600; color: var(--link);
   .hero { grid-template-columns: minmax(0, 1fr); }
   .hero-figure { margin-top: 2rem; }
   .hand { font-size: 21px; }
-  .skills-grid { grid-template-columns: 1fr 1fr; }
-  .skill-group { padding: 16px 14px 20px; }
+  .skill-group { padding: 16px 16px 20px; }
   .cards, .card--featured, .card:last-child:nth-child(even) { grid-template-columns: 1fr; }
   .card--featured .card-figure, .card:last-child:nth-child(even) .card-figure { border-right: 0; border-bottom: 2px solid var(--ink); aspect-ratio: 4 / 3; min-height: 0; }
   .card--featured .card-text { padding: 20px 22px 22px; gap: 10px; }
@@ -355,8 +357,11 @@ details.sources summary { cursor: pointer; font-weight: 600; color: var(--link);
   .lost { grid-template-columns: 1fr; }
   .lost svg { max-width: 260px; }
 }
-@media (max-width: 400px) {
+@media (max-width: 560px) {
   .skills-grid { grid-template-columns: 1fr; }
+  .skill-group, .skill-group ul { display: block; }
+}
+@media (max-width: 400px) {
   .credentials li { grid-template-columns: 1fr; }
   .cred-result { grid-column: 1; grid-row: auto; justify-self: start; margin-top: 6px; }
 }
