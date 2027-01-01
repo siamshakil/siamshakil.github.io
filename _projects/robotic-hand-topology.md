@@ -1,6 +1,6 @@
 ---
 title: "Topology-optimized robotic arm"
-order: 1
+order: 4
 year: 2019
 status: "Topology optimization"
 tags: ["Topology Optimization", "SIMP", "Robotics", "FEA"]
