@@ -1,12 +1,12 @@
 # This file drives the Skills section. `link` is optional: point it at work that shows the skill.
 
-- domain: "CAD and drawings"
+- domain: "3D modeling and drafting"
   items:
-    - name: "SolidWorks"
-    - name: "NX"
-    - name: "Rhino 3D"
-    - name: "AutoCAD"
-    - name: "PDM, PLM"
+    - name: "Explicit and parametric modeling (SolidWorks, NX, Rhino 3D)"
+    - name: "Algorithmic and implicit modeling (Grasshopper, nTop)"
+    - name: "Polygon and mesh modeling (Blender, 3ds Max)"
+    - name: "2D drafting (AutoCAD)"
+    - name: "R&D and commercial item data management (PDM, PLM)"
 
 - domain: "Analysis"
   items:
@@ -18,13 +18,14 @@
 
 - domain: "Design methods"
   items:
+    - name: "Design thinking, Double Diamond"
     - name: "TRIZ"
       link: "/writing/2025/04/triz-in-practice/"
+    - name: "QFD, robust design, Lean"
     - name: "DFM, DFA, DFX"
       link: "/projects/niv-helmet-collar/"
-    - name: "QFD"
-    - name: "Design thinking, Double Diamond"
-    - name: "Robust design, Lean"
+    - name: "Human-AI agent co-design"
+      link: "https://methodandfolly.substack.com/p/design-intent-fidelity-and-ai"
 
 - domain: "Industries"
   items:
@@ -36,16 +37,15 @@
 
 - domain: "Business"
   items:
-    - name: "Sales management"
+    - name: "Customer relationship and sales management"
     - name: "Business development and operations"
     - name: "Project and product management"
-    - name: "R&D data operations"
+    - name: "AI-assisted business operations"
 
-- domain: "Making and tools"
+- domain: "Cross-discipline"
   items:
+    - name: "Ontology and knowledge management (PKM)"
+    - name: "Data modeling, analysis and statistics (Excel, R, Power BI, Tableau)"
     - name: "Additive manufacturing (FDM, SLA)"
       link: "/projects/niv-helmet-collar/"
-    - name: "AI-assisted design workflows"
-      link: "https://methodandfolly.substack.com/p/design-intent-fidelity-and-ai"
-    - name: "Knowledge management (PKM)"
-    - name: "Data analysis (Excel, R, Power BI)"
+    - name: "Supply chain analysis (CSCA)"

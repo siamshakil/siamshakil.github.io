@@ -12,8 +12,8 @@ layout: default
   </div>
   <a class="hero-figure" href="{{ '/projects/samaras-suppliers/' | relative_url }}" aria-label="See the Samaras drop box project">{% include hero-art.html %}</a>
   <dl class="title-block">
-    <div><dt>Now</dt><dd>{{ site.author.role }}, {{ site.author.org }}</dd></div>
-    <div><dt>Before</dt><dd>{{ site.author.before }}</dd></div>
+    <div><dt>Affiliation</dt><dd>{{ site.author.affiliation }}</dd></div>
+    <div><dt>Roles</dt><dd>{{ site.author.roles | escape }}</dd></div>
     <div><dt>Focus</dt><dd>{{ site.author.domain_focus }}</dd></div>
     <div><dt>Based in</dt><dd>{{ site.author.location }}</dd></div>
   </dl>
@@ -25,9 +25,9 @@ layout: default
     <div class="about-body">
       <p class="about-lead">The most interesting problems sit at the boundary between how something works and whether it should exist at all.</p>
       <p>I'm a mechanical engineer who also works in commercial territory. I started at <strong>BanglaCAT</strong> as a Management Trainee Officer, managing business accounts for some of Bangladesh's most prominent organizations and supporting their energy-generation operations.</p>
-      <p>I then moved to <strong>BJIT's mechanical department</strong> as an external R&amp;D engineer. I work with clients across Northern Europe, the USA and Japan, with direct exposure to global R&amp;D operations and cross-border stakeholder management.</p>
+      <p>I then moved to <strong>BJIT's mechanical department</strong> as an external R&amp;D engineer. I work with clients across Northern Europe, the USA and Japan, with direct exposure to global R&amp;D operations, commercial item coordination and cross-border stakeholder management.</p>
       <p>Alongside this I've kept professional connections across the automobile, HVAC and manufacturing industries, and taken on independent technology and business consulting.</p>
-      <p>I want to work where business and technology meet, especially in EVs, clean energy and additive manufacturing. I'm also building AI-assisted workflows into how I design, and <a href="{{ '/writing/' | relative_url }}">writing about it</a>.</p>
+      <p>My professional interest lies where business and technology meet, especially in e-mobility, energy and manufacturing. I'm also building AI-assisted workflows into how I design, and <a href="{{ '/writing/' | relative_url }}">writing about it</a>.</p>
     </div>
     <div>
       <h3 class="table-title">Credentials and awards</h3>
@@ -41,14 +41,14 @@ layout: default
 </section>
 
 <section id="skills" class="section container">
-  <div class="section-head"><span class="balloon" aria-hidden="true">2</span><h2>Skills</h2><p>Skills with an arrow link to work that uses them.</p></div>
+  <div class="section-head"><span class="balloon" aria-hidden="true">2</span><h2>Skills and experience</h2><p>Skills with an arrow link to work that uses them.</p></div>
   <div class="skills-grid">
     {% for domain in site.data.skills %}
     <div class="skill-group">
       <h3>{{ domain.domain }}</h3>
       <ul>
         {% for skill in domain.items %}
-        <li>{% if skill.link %}<a href="{{ skill.link | relative_url }}">{{ skill.name }}<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5l7-7M4 2.5h5.5V8" /></svg></a>{% else %}{{ skill.name }}{% endif %}</li>
+        <li>{% if skill.link %}<a href="{{ skill.link | relative_url }}">{{ skill.name | escape }}<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 9.5l7-7M4 2.5h5.5V8" /></svg></a>{% else %}{{ skill.name | escape }}{% endif %}</li>
         {% endfor %}
       </ul>
     </div>

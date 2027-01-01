@@ -279,6 +279,18 @@ Figures as of December 2026. Bangladesh budget figures are the proposals present
   // Fade the right edge of tables that can scroll sideways, until scrolled to the end
   function markScroll(box) {
     var more = box.scrollWidth - box.clientWidth - box.scrollLeft > 4;
+    // Scrollable tables take keyboard focus, named by the heading above them
+    if (box.scrollWidth - box.clientWidth > 4) {
+      var h = box.previousElementSibling;
+      while (h && !h.classList.contains('evk-h3')) h = h.previousElementSibling;
+      box.tabIndex = 0;
+      box.setAttribute('role', 'region');
+      box.setAttribute('aria-label', (h ? h.textContent : 'Table') + ', scrolls sideways');
+    } else {
+      box.removeAttribute('tabindex');
+      box.removeAttribute('role');
+      box.removeAttribute('aria-label');
+    }
     box.classList.toggle('has-more', more);
   }
   var boxes = Array.prototype.slice.call(root.querySelectorAll('.evk-scroll'));
