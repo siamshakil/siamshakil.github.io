@@ -17,7 +17,8 @@ image_h: 1333
 {% include figure.html name="magpie-hero" w="2000" h="1333" wide=true eager=true alt="Magpie with its outer panels hidden: a folded-steel body on four wheels with the battery in the floor" points="740,650,430,800,Battery: flat in the floor;650,800,560,1000,Side sill: folded box section beside the battery;1355,432,1500,290,Pillars and roof rails: folded sections;375,255,170,150,Rear structure around the drive unit;1480,740,1650,560,Front towers above the springs;1545,1105,1760,1240,Front bumper beam and radiator" caption="Outer panels, doors, seats and glass hidden. Blue: floor and front. Green: rear. Gray: pillars and roof. Orange: adapter plates." %}
 
 Modern car bodies are pressed in large, costly tools. Magpie asks what an electric car looks like if every body part must come from flat sheet, a laser cutter and a press brake, and
-the hardest parts come from a car already on sale in Bangladesh.
+the hardest parts come from a car already on sale in Bangladesh. The name and the lifted tail of its outer shape
+come from the oriental magpie-robin.
 
 <dl class="facts">
 <div><dt>different sheet parts</dt><dd>209</dd></div>
@@ -41,8 +42,10 @@ reuse off-the-shelf parts wherever possible, and keep the structure simple enoug
 - **Make:** body, doors, adapter plates, glass and trim. By mass, about 61% of the car is bought and 39% is custom-made,
   on current estimates.
 
-Dhaka traffic changed the range question. At about 6 km/h the air conditioning, not the motor, drains the
-battery, so 420 km is out of reach in a jam. The city target became five commuting days between charges. That is a target, not a result yet.
+Dhaka traffic changed the range question. At 6.4 km/h the air conditioning, not the motor, drains the
+battery. With cooling and other electrics drawing 1.8 kW, the model gives about 188 km, so 420 km is out of reach in a
+jam. The city target became five 40 km commuting days between charges. That needs an average draw of 1.6 kW or less,
+which has not been shown yet.
 
 ## The decision that shaped the car
 
@@ -61,7 +64,7 @@ the car.
 </table>
 </div>
 
-I chose B. It costs half a meter of turning circle and longer cables and pipes, but it is the only layout
+Claude found the problem and compared the three layouts. I approved B. It costs half a meter of turning circle and longer cables and pipes, but it is the only layout
 that gives an adult usable foot room in the back.
 
 {% include figure.html name="magpie-section" w="2000" h="700" wide=true alt="Section cut along the middle of the car, showing seats above a flat battery, the rear drive unit and the front bay" points="985,540,985,636,Battery: kept whole under a flat floor;850,567,850,636,Guard: 12 mm sandwich panel with a 12 mm gap;414,493,620,636,Rear drive unit: 230 kW;1500,505,1450,636,High-voltage cable to the front;820,490,820,370,Folded floor structure;1982,445,1920,300,Bolt-on front bumper beam" %}
@@ -111,26 +114,62 @@ The same plates in the full model, front and rear:
 
 ## Who did what
 
-- **Me:** the brief and its limits, the donor strategy, the choice of layout and the call to use a
-  folded-steel body.
-- **Claude:** the CAD model, parts list, flat patterns and screening calculations, over 26 revisions.
+- **Me:** the brief and its limits, and the decisions on donor car, body type and wheelbase.
+- **Claude:** the options behind those decisions, then the CAD model, parts list, flat patterns and screening
+  calculations, over 26 revisions.
+
+Claude came back with numbers and questions, and I answered them. Three of my calls changed the work:
+
+- **Daily distance:** Claude suggested 30 km a day for the Dhaka target. I raised it to 40 km.
+- **Buildable first:** I put the frame and sheet metal ahead of styling. Claude then rebuilt the body so that every
+  piece is a single sheet a workshop can cut.
+- **Open underbody:** I noticed that only the battery was covered from below. Revision 26 added front
+  and rear undertrays, for about 8 kg.
 
 The model is written as text, so each revision can be read and compared like an edit to a document.
+
+## What the reviews caught
+
+Claude reviewed its own work for safety at several stages, and each round found real faults.
+
+- **Battery support:** in the first layout, nothing held up the 580 kg battery. It gained a bolted frame, side
+  ledges, and front and rear mounts.
+- **Battery position:** I had approved a layout based on the battery case alone. A rescue sheet for the donor car
+  showed mounting brackets that would overlap the rear motor by about 56 mm. The battery moved 84 mm forward.
+- **Front rails:** the upper rails stopped 6 mm short of the spring towers, so they carried nothing. This was the main
+  cause of the low twist stiffness in the first row below.
+- **Front seats:** the seat bolts ended below the seat runners and had no nuts. The holes were moved and proper bolts
+  and nuts added.
+
+<div class="sheet-table" role="region" aria-label="How the body changed" tabindex="0">
+<table>
+<thead><tr><th scope="col">Stage</th><th scope="col">Different sheet parts</th><th scope="col">Body and adapter plates</th><th scope="col">Twist stiffness, bare body</th></tr></thead>
+<tbody>
+<tr><th scope="row">First single-sheet body</th><td>162</td><td>422 kg</td><td>6 kNm per degree</td></tr>
+<tr><th scope="row">After strength fixes</th><td>187</td><td>453 kg</td><td>about 13</td></tr>
+<tr><th scope="row">Now, revision 26</th><td>209</td><td>493 kg</td><td>17.4, last run on revision 22</td></tr>
+</tbody>
+</table>
+</div>
+
+Part of the added steel is crash structure and fixings for the seats, belts and steering column.
 
 ## What the checks say
 
 - **Cutting files:** all 209 were read back and match the model.
 - **Fit:** the body and adapter plates passed an exact overlap check.
-- **Strength:** an early screening put four joints below the 1.3 target, the lowest at 0.84. They have since
-  been reinforced, but not analyzed again.
+- **Strength:** the last screening, on revision 22, put four joints below the target safety factor of 1.3, the lowest
+  at 0.84. They have since been reinforced by rule of thumb, but not analyzed again.
 - **Twist stiffness:** about 17.4 kNm per degree for the bare body, against a target of 20.
 - **Weld life:** the lowest estimate was about 70,000 km, against an aim of 300,000 km.
-- **Mass:** about 2,195 kg, 95 kg over target.
+- **Mass:** about 2,195 kg, 95 kg over target. With four adults aboard, only about 6 kg is left for luggage under the
+  donor car's loaded limit.
+- **Crash:** hand estimates only. The front structure absorbs about 116 kJ, and a 50 km/h crash carries 212 to 245 kJ.
 
 ## What comes next
 
 The project is still at the exploration stage. The commercial parts list, the bill of materials (BOM) and
 the manufacturing bill of materials (MBOM) are all under review. The next step is to analyze and optimize
-the chassis and mounting frames in depth.
+the chassis and mounting frames in depth, starting with the front wheelhouse and the spring tower welds.
 
-Nothing has been built or physically tested, crash has only hand estimates, and the car is not road-legal.
+Nothing has been built or physically tested, and the car is not road-legal.
